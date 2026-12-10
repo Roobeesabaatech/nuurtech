@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" data-lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nuur Tech - Learn, Organize, Grow</title>
+<meta name="description" content="Nuur Tech is an Android app in Afaan Oromoo and English: Ethiopian calendar, prayer times, Qibla, Nuur Locker vault, documents, money, habits, study tools, QR, voice rooms and more. By Roobee Sabaa Tech.">
+<meta property="og:title" content="Nuur Tech - Learn, Organize, Grow"><meta property="og:description" content="Nuur Tech is an Android app in Afaan Oromoo and English: Ethiopian calendar, prayer times, Qibla, Nuur Locker vault, documents, money, habits, study tools, QR, voice rooms and more. By Roobee Sabaa Tech."><meta property="og:type" content="website">
+<meta name="theme-color" content="#0f766e">
+<style>
+:root{--bg:#f6f8fb;--card:#ffffff;--ink:#0f172a;--mut:#475569;--line:#e2e8f0;--brand:#0f766e;--brand2:#0369a1;--accent:#f59e0b;--soft:#ecfdf5}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#111a2e;--ink:#e6edf7;--mut:#a3b1c6;--line:#1f2b45;--brand:#2dd4bf;--brand2:#38bdf8;--soft:#0f2a2a}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.65;-webkit-text-size-adjust:100%}
+a{color:var(--brand2)}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+header.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:12px;height:56px}
+.logo{font-weight:800;font-size:19px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo i{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;font-style:normal;font-size:13px;display:grid;place-items:center}
+nav.links{margin-left:auto;display:flex;gap:14px;align-items:center;font-size:14px}
+nav.links a{color:var(--mut);text-decoration:none}
+nav.links a:hover{color:var(--ink)}
+button.lang{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer}
+.hero{background:linear-gradient(135deg,#0f766e 0%,#0369a1 100%);color:#fff;padding:54px 0 60px}
+.hero h1{font-size:clamp(34px,7vw,56px);line-height:1.08;margin:0 0 10px;letter-spacing:-.02em}
+.hero p.tag{font-size:clamp(16px,3.4vw,20px);opacity:.95;margin:0 0 6px;font-weight:600}
+.hero p.sub{max-width:640px;opacity:.92;margin:12px 0 24px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 18px;border-radius:12px;font-weight:700;text-decoration:none;font-size:15px}
+.btn.primary{background:#fff;color:#0f766e}.btn.ghost{border:1.5px solid rgba(255,255,255,.7);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:30px}
+.stat{background:rgba(255,255,255,.14);border-radius:14px;padding:12px 14px}.stat b{display:block;font-size:24px}.stat span{font-size:13px;opacity:.9}
+section{padding:40px 0 6px}
+h2{font-size:clamp(24px,4.6vw,32px);margin:0 0 6px;letter-spacing:-.01em}
+.lead{color:var(--mut);max-width:720px;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.card .ic{font-size:26px;width:46px;height:46px;border-radius:13px;background:var(--soft);display:grid;place-items:center;margin-bottom:10px}
+.card h3{margin:0 0 4px;font-size:17px}.card p{margin:0;color:var(--mut);font-size:14.5px}
+.tag-soon{display:inline-block;margin-left:6px;font-size:11px;font-weight:700;background:var(--accent);color:#1f1300;border-radius:999px;padding:2px 8px;vertical-align:middle}
+.vision{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;margin-top:6px}
+.vision blockquote{margin:0;font-size:clamp(18px,3.6vw,22px);font-weight:700;line-height:1.4}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pills span{background:var(--soft);border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:600}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+ul.clean{margin:8px 0 0;padding-left:20px;color:var(--mut)}
+footer{margin-top:50px;border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut);font-size:14px}
+footer a{margin-right:14px}
+html[data-lang="om"] .en{display:none}html[data-lang="en"] .om{display:none}
+/* legal pages */
+.doc{padding:30px 0 10px}.doc h1{font-size:clamp(28px,6vw,40px);margin:0 0 4px}
+.doc h2{font-size:21px;margin:30px 0 6px}.doc h3{font-size:17px;margin:18px 0 4px}
+.meta{color:var(--mut);font-size:14px;margin:0 0 18px}
+.box{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:16px 0}
+.box.om{border-left:4px solid var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:10px 0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.03em}
+code{background:var(--soft);padding:1px 6px;border-radius:6px;font-size:13px;word-break:break-all}
+.toc{columns:2;column-gap:24px;font-size:14.5px}.toc a{display:block;padding:2px 0}
+@media(max-width:600px){.toc{columns:1}th,td{padding:8px}nav.links a.h{display:none}}
+</style><script>(function(){var d=document.documentElement,l='en';try{l=localStorage.getItem('nt_lang')||'en'}catch(e){}
+d.setAttribute('data-lang',l);window.ntLang=function(){l=(d.getAttribute('data-lang')==='en')?'om':'en';d.setAttribute('data-lang',l);try{localStorage.setItem('nt_lang',l)}catch(e){}}})();</script></head><body>
+<header class="top"><div class="wrap">
+<a class="logo" href="index.html"><i>NT</i>Nuur Tech</a>
+<nav class="links"><a class="h" href="index.html#features">Features</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><button class="lang" onclick="ntLang()" aria-label="Language"><span class="en">Afaan Oromoo</span><span class="om">English</span></button></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<h1>Nuur Tech</h1>
+<p class="tag"><span class="en">Learn • Organize • Grow</span><span class="om">Baradhu • Qindeessi • Guddadhu</span></p>
+<p class="sub"><span class="en">Many tools, one app. Nuur Tech is an Android app in Afaan Oromoo and English that brings your everyday life together: faith, study, money, privacy, productivity and community.</span><span class="om">Meeshaalee baay'ee, app tokko. Nuur Tech app Android Afaan Oromoo fi English dubbatu, jireenya guyyaa guyyaa kee bakka tokkotti walitti qabu: amantaa, barnoota, qarshii, dhoksaa, hojii fi hawaasa.</span></p>
+<div class="btns"><a class="btn primary" href="#features"><span class="en">Explore features</span><span class="om">Meeshaalee ilaali</span></a><a class="btn ghost" href="#contact"><span class="en">Contact us</span><span class="om">Nu qunnami</span></a></div>
+<div class="stats">
+<div class="stat"><b>20+</b><span><span class="en">tools in one app</span><span class="om">meeshaalee app tokko keessa</span></span></div>
+<div class="stat"><b>2</b><span><span class="en">languages</span><span class="om">afaan</span></span></div>
+<div class="stat"><b>Android</b><span><span class="en">Android 7.0 and up</span><span class="om">Android 7.0 fi isa ol</span></span></div>
+<div class="stat"><b><span class="en">Private</span><span class="om">Dhoksaa</span></b><span><span class="en">your data stays on your phone</span><span class="om">daataan kee bilbila kee irra jira</span></span></div>
+</div></div></div>
+
+<div class="wrap">
+<section id="vision"><div class="vision">
+<h2><span class="en">Our vision</span><span class="om">Mul'ata keenya</span></h2>
+<blockquote><span class="en">To build useful technology, in our own language, that people everywhere can trust and enjoy.</span><span class="om">Teeknooloojii bu'a qabeessa, afaan keenyaan, namoonni bakka hundaa amanuu fi itti gammaduu danda'an ijaaruu.</span></blockquote>
+<p class="lead" style="margin-top:12px"><span class="en">Nuur Tech began as one developer's idea and keeps growing with every update. New tools are added all the time, and we add only what truly helps people. Our goal is to keep growing it into a technology product the whole world can admire.</span><span class="om">Nuur Tech yaada dargaggeessa tokkoo irraa jalqabee, haaromsa hundaan guddachaa jira. Meeshaaleen haaraan yeroo hunda dabalamu; kan dhugaan namaaf fayyadu qofa dabalna. Kaayyoon keenya, oomisha teeknooloojii addunyaan guutuun itti dinqisiifatu taasisuuf guddisuu dha.</span></p>
+<div class="pills"><span><span class="en">Built in Ethiopia</span><span class="om">Itoophiyaa keessatti kan ijaarame</span></span><span><span class="en">Afaan Oromoo first</span><span class="om">Afaan Oromoo duraan</span></span><span><span class="en">Privacy by design</span><span class="om">Dhoksaa jalqabumaa</span></span><span><span class="en">Always improving</span><span class="om">Yeroo hunda fooyya'aa</span></span></div>
+</div></section>
+
+<section id="features"><h2><span class="en">Everything in one place</span><span class="om">Hundi bakka tokkotti</span></h2>
+<p class="lead"><span class="en">Tap through the tools below. More are being added, so check back often.</span><span class="om">Meeshaalee armaan gadii ilaali. Kan haaraan dabalamaa jira, yeroo yeroon ilaali.</span></p>
+<div class="grid"><div class="card"><div class="ic">📅</div><h3><span class="en">Ethiopian Calendar</span><span class="om">Kaalaandarii Itoophiyaa</span></h3><p><span class="en">Ethiopian, Gregorian and Hijri dates side by side, a date converter, holidays, agenda, weather, news and football leagues.</span><span class="om">Guyyaa Itoophiyaa, Gregorian fi Hijri, jijjiirraa guyyaa, ayyaana, sagantaa, haala qilleensaa, oduu fi ispoortii.</span></p></div><div class="card"><div class="ic">🕌</div><h3><span class="en">Prayer Times & Azan</span><span class="om">Yeroo Salaataa fi Azaan</span></h3><p><span class="en">Accurate prayer times for where you are, azan alerts, and automatic silent mode during prayer.</span><span class="om">Yeroo salaataa bakka jirtutti, beeksisa azaan, fi yeroo salaataa sagalee bilbilaa callisisuu.</span></p></div><div class="card"><div class="ic">🧭</div><h3><span class="en">Qibla Direction</span><span class="om">Kallattii Qiblaa</span></h3><p><span class="en">Shows the way to the Qibla with your phone's sensors.</span><span class="om">Kallattii Qiblaa meeshaa bilbilaa fayyadamee agarsiisa.</span></p></div><div class="card"><div class="ic">📿</div><h3><span class="en">E-Tasbeeh & Islamic Tools</span><span class="om">E-Tasbeeh fi Meeshaalee Islaamaa</span></h3><p><span class="en">Digital tasbeeh counter, Khatm Qur'an, Muslim azkar and salawat in one place.</span><span class="om">Tasbeeh dijitaalaa, Khatmu Qur'aanaa, azkaara fi salawaata bakka tokkotti.</span></p></div><div class="card"><div class="ic">🔐</div><h3><span class="en">Nuur Locker</span><span class="om">Nuur Locker</span></h3><p><span class="en">A private vault for photos, videos, audio, documents, notes, contacts and passwords. PIN, pattern, password or fingerprint; intruder photo after 3 wrong tries; decoy locker; private browser; and App Locker for other apps.</span><span class="om">Kuusaa dhoksaa suuraa, viidiyoo, sagalee, dookumantii, yaadannoo, lakkoofsa bilbilaa fi password. PIN, pattern, password ykn quba-maxxansaa; yeroo sadii dogoggoree suuraa nama seenuu yaale; Decoy Locker; Browser dhoksaa; App Locker.</span></p></div><div class="card"><div class="ic">📄</div><h3><span class="en">Document</span><span class="om">Document</span></h3><p><span class="en">Create and edit Word, Sheet, Slide and PDF documents on your phone.</span><span class="om">Word, Sheet, Slide fi PDF bilbila kee irratti uumi, gulaali.</span></p></div><div class="card"><div class="ic">💰</div><h3><span class="en">My Money</span><span class="om">Qarshii Koo</span></h3><p><span class="en">Track income, spending and budget. Includes Iqqub.</span><span class="om">Galii, baasii fi bajata hordofi. Iqqubas of keessaa qaba.</span></p></div><div class="card"><div class="ic">🔥</div><h3><span class="en">Good Habits</span><span class="om">Gochaa Gaarii</span></h3><p><span class="en">Build daily streaks and keep good habits going.</span><span class="om">Guyyaa guyyaan gochaa gaarii itti fufsiisi.</span></p></div><div class="card"><div class="ic">🎓</div><h3><span class="en">Study Tools</span><span class="om">Meeshaalee Barnootaa</span></h3><p><span class="en">Focus timer, GPA calculator and class timetable for students.</span><span class="om">Yeroo xiyyeeffannaa, herrega GPA fi sagantaa barnootaa barattootaaf.</span></p></div><div class="card"><div class="ic">💱</div><h3><span class="en">Exchange Rates</span><span class="om">Sharafa</span></h3><p><span class="en">Black-market and official exchange rates.</span><span class="om">Sharafa gabaa gurraachaa fi sirna.</span></p></div><div class="card"><div class="ic">🔳</div><h3><span class="en">Smart QR & File Hub</span><span class="om">Smart QR & File Hub</span></h3><p><span class="en">Create and scan QR codes with the built-in camera scanner and share files.</span><span class="om">QR uumi, kaameraa app keessaa fayyadamee scan godhi, faayila qoodi.</span></p></div><div class="card"><div class="ic">📣</div><h3><span class="en">Social Media Studio</span><span class="om">Social Media Studio</span></h3><p><span class="en">Captions, bio ideas and a post planner for creators.</span><span class="om">Caption, yaada bio fi karoora poostii uumtootaaf.</span></p></div><div class="card"><div class="ic">🎙️</div><h3><span class="en">Chat Voice</span><span class="om">Chat Voice</span></h3><p><span class="en">Join live voice rooms: talk, listen and learn together.</span><span class="om">Kutaalee sagalee kallattiin seeni: haasa'i, dhaggeeffadhu, wajjin baradhu.</span></p></div><div class="card"><div class="ic">🤖</div><h3><span class="en">Help AI</span><span class="om">Help AI</span></h3><p><span class="en">Ask in plain words in Afaan Oromoo or English and get step-by-step answers about the app.</span><span class="om">Afaan Oromoo ykn English ifatti gaafadhu, deebii tarkaanfiidhaan argadhu.</span></p></div><div class="card"><div class="ic">☁️</div><h3><span class="en">Backup & Restore</span><span class="om">Backup fi Restore</span></h3><p><span class="en">Back up your app data to your own private Google Drive app folder, or save it to a file.</span><span class="om">Daataa app kee Google Drive kee keessatti bakka dhoksaa ykn faayila tokkootti olkaa'i.</span></p></div><div class="card"><div class="ic">✅</div><h3><span class="en">Tasks, Reminders & Notes</span><span class="om">Hojii, Yaadachiisa fi Yaadannoo</span></h3><p><span class="en">Plan your day, get reminders and keep notes, with daily tips to grow.</span><span class="om">Guyyaa kee qindeessi, yaadachiisa fudhadhu, yaadannoo qabadhu, gorsa guyyaa guyyaa argadhu.</span></p></div><div class="card"><div class="ic">🖼️</div><h3><span class="en">Developer Gallery</span><span class="om">Gaalarii Developer</span></h3><p><span class="en">Photos of the developer, downloaded once and viewable offline.</span><span class="om">Suuraalee developer yeroo tokko buufamee internet malee ilaalama.</span></p></div><div class="card"><div class="ic">🚀</div><h3>AI Tech &amp; Code Lab<span class="tag-soon"><span class="en">Coming soon</span><span class="om">Dhiyeenyatti</span></span></h3><p><span class="en">A future space for AI and coding tools. We will only ship it when it is genuinely useful.</span><span class="om">Bakka gara fuulduraatti meeshaalee AI fi koodii itti argaman. Yeroo dhugaadhaan fayyadu qofa dhiyaata.</span></p></div></div></section>
+
+<section id="privacy-first"><h2><span class="en">Privacy and safety first</span><span class="om">Dhoksaa fi nageenya duraan</span></h2>
+<div class="two">
+<div class="card"><h3><span class="en">Your data stays with you</span><span class="om">Daataan kee si bira jira</span></h3><p><span class="en">Notes, tasks, money, habits, documents and your Locker vault live on your own device. We do not sell your data and we show no ads.</span><span class="om">Yaadannoo, hojii, qarshii, gochaa, dookumantii fi Locker kee meeshaa kee irra jira. Daataa kee hin gurguru, beeksisa (ads) hin agarsiifnu.</span></p></div>
+<div class="card"><h3><span class="en">You are in control</span><span class="om">Ati to'attaa</span></h3><p><span class="en">Every permission is optional and used only for its feature. Backups go to your own private Google Drive app folder. Read our full <a href="privacy.html">Privacy Policy</a>.</span><span class="om">Hayyama hundi filannoo dha, feature isaatiif qofa fayyada. Backup Google Drive kee kuusaa dhoksaa keessatti. <a href="privacy.html">Seera Dhoksaa</a> guutuu dubbisi.</span></p></div>
+</div></section>
+
+<section id="about"><h2><span class="en">About the developer</span><span class="om">Waa'ee developer</span></h2>
+<p class="lead"><span class="en">Nuur Tech is designed and developed by <b>Robsen Mohammed Ahmed (Roobee Sabaa)</b> under <b>Roobee Sabaa Tech</b>. It is built with the support of family, friends and the community, and we are grateful to everyone who helped.</span><span class="om">Nuur Tech <b>Robsen Mohammed Ahmed (Roobee Sabaa)</b> tiin, <b>Roobee Sabaa Tech</b> jalatti, qophaa'ee ijaarame. Deeggarsa maatii, hiriyyoota fi hawaasaan ijaarame; hunda isaaniif galatoomaa.</span></p></section>
+
+<section id="contact"><h2><span class="en">Contact</span><span class="om">Qunnamtii</span></h2>
+<p class="lead"><span class="en">Questions, feedback, ideas or issues? Email us and we will reply as soon as we can.</span><span class="om">Gaaffii, yaada, falmii ykn rakkoo qabdaa? Email nuuf ergi, yeroo dandeenyeen deebii siif kenna.</span></p>
+<p><a class="btn primary" style="background:var(--brand);color:#fff" href="mailto:robsenmahammed@gmail.com">robsenmahammed@gmail.com</a></p>
+<p class="lead"><span class="en">Package: <code>com.roobeesabaa.nuurtech</code></span><span class="om">Maqaa package: <code>com.roobeesabaa.nuurtech</code></span></p></section>
+</div>
+
+<footer><div class="wrap">
+<div><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="mailto:robsenmahammed@gmail.com">Contact</a></div>
+<p>&copy; 2026 Roobee Sabaa Tech. Nuur Tech is developed by Robsen Mohammed Ahmed (Roobee Sabaa).</p>
+</div></footer></body></html>
