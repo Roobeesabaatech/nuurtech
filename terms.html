@@ -3,17 +3,21 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Terms of Service - Nuur Tech</title>
 <meta name="description" content="Terms of Service for the Nuur Tech Android app.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="logo.png" type="image/png">
 <link rel="canonical" href="https://roobeesabaatech.github.io/nuurtech/terms.html">
-<meta property="og:title" content="Terms of Service - Nuur Tech"><meta property="og:description" content="Terms of Service for the Nuur Tech Android app."><meta property="og:type" content="website"><meta property="og:url" content="https://roobeesabaatech.github.io/nuurtech/terms.html">
-<meta name="twitter:card" content="summary"><meta name="theme-color" content="#0f766e">
-<script>(function(){var d=document.documentElement,l=null,t=null;try{l=localStorage.getItem('nt_lang');t=localStorage.getItem('nt_theme')}catch(e){}
+<meta property="og:title" content="Terms of Service - Nuur Tech"><meta property="og:description" content="Terms of Service for the Nuur Tech Android app."><meta property="og:type" content="website"><meta property="og:url" content="https://roobeesabaatech.github.io/nuurtech/terms.html"><meta property="og:image" content="https://roobeesabaatech.github.io/nuurtech/banner.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0a2a8f">
+<script>(function(){var d=document.documentElement,l=null,t=null,T=['dark','light','islamic','student'];try{l=localStorage.getItem('nt_lang');t=localStorage.getItem('nt_theme')}catch(e){}
 if(!l){l=((navigator.language||'en').toLowerCase().indexOf('om')===0)?'om':'en'}
-if(!t){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}
+if(T.indexOf(t)<0){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}
 d.setAttribute('data-lang',l);d.setAttribute('data-theme',t);
-window.ntLang=function(){l=d.getAttribute('data-lang')==='en'?'om':'en';d.setAttribute('data-lang',l);try{localStorage.setItem('nt_lang',l)}catch(e){}};
-window.ntTheme=function(){t=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',t);try{localStorage.setItem('nt_theme',t)}catch(e){}};
-window.ntMenu=function(){document.getElementById('nav').classList.toggle('open')};})();</script><style>
+window.ntSetLang=function(v){l=v;d.setAttribute('data-lang',v);try{localStorage.setItem('nt_lang',v)}catch(e){}};
+window.ntSetTheme=function(v){t=v;d.setAttribute('data-theme',v);try{localStorage.setItem('nt_theme',v)}catch(e){}ntMarkTheme();ntThemeClose()};
+window.ntMarkTheme=function(){var b=document.querySelectorAll('.topt');for(var i=0;i<b.length;i++){b[i].classList.toggle('on',b[i].getAttribute('data-t')===t)}};
+window.ntThemeOpen=function(){ntMarkTheme();document.getElementById('tback').classList.add('open')};
+window.ntThemeClose=function(){document.getElementById('tback').classList.remove('open')};
+window.ntMenu=function(){document.getElementById('nav').classList.toggle('open')};
+document.addEventListener('DOMContentLoaded',function(){var s=document.getElementById('langsel');if(s)s.value=l;ntMarkTheme()});})();</script><style>
 :root{--bg:#f7f9fc;--bg2:#eef3f9;--card:#fff;--ink:#0b1324;--mut:#52607a;--line:#e3e9f2;--brand:#0f766e;--brand2:#0369a1;--grad:linear-gradient(135deg,#0f766e,#0369a1);--accent:#f59e0b;--soft:#e8f7f3;--shadow:0 10px 30px -12px rgba(15,23,42,.18);--r:20px}
 :root[data-theme="dark"]{--bg:#09101e;--bg2:#0d1730;--card:#111b32;--ink:#e8eef9;--mut:#9fb0cc;--line:#1f2d4b;--brand:#2dd4bf;--brand2:#38bdf8;--grad:linear-gradient(135deg,#0d9488,#0369a1);--soft:#0e2a30;--shadow:0 10px 30px -12px rgba(0,0,0,.6)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -125,10 +129,108 @@ code{background:var(--soft);padding:1px 6px;border-radius:6px;font-size:13px;wor
 .notfound{min-height:60vh;display:grid;place-items:center;text-align:center;padding:40px 0}
 .notfound h1{font-size:90px;margin:0;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style></head><body>
+
+:root[data-theme="dark"]{--bg:#060b16;--bg2:#0b1424;--card:#0e1626;--ink:#e8eef9;--mut:#9fb0cc;--line:#1a2740;--brand:#38bdf8;--brand2:#60a5fa;--grad:linear-gradient(135deg,#0a6cff,#0b3fa8);--soft:#0f1f38;--shadow:0 10px 30px -12px rgba(0,0,0,.7)}
+:root[data-theme="islamic"]{--bg:#fbf5ea;--bg2:#f4ead6;--card:#fffdf8;--ink:#2b1d0a;--mut:#6b5a40;--line:#eadfc7;--brand:#15803d;--brand2:#a16207;--grad:linear-gradient(135deg,#166534,#a16207);--accent:#ca8a04;--soft:#f1f7e8}
+:root[data-theme="student"]{--bg:#f0fbf4;--bg2:#e2f6ea;--card:#ffffff;--ink:#0f2a1c;--mut:#486a58;--line:#d3ecdd;--brand:#0e9f6e;--brand2:#2563eb;--grad:linear-gradient(135deg,#2563eb,#0e9f6e);--soft:#e6f8ee}
+/* header like banner mock */
+header.top{background:var(--card)}
+header.top .wrap{max-width:1240px;height:68px}
+.logo img{width:44px;height:44px;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+nav.links a.l.on{background:var(--grad);color:#fff}
+nav.links a.l .hi{margin-right:5px}
+.langsel{appearance:none;-webkit-appearance:none;border:1px solid var(--line);background:var(--card) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6'><path d='M1 1l4 4 4-4' fill='none' stroke='%23888' stroke-width='1.6'/></svg>") no-repeat right 12px center;color:var(--ink);border-radius:999px;height:38px;padding:0 32px 0 14px;font-weight:700;font-size:13.5px;cursor:pointer}
+/* banner */
+.banner{background:#0a2a8f;line-height:0}
+.banner img{display:block;width:100%;height:auto;max-width:1600px;margin:0 auto}
+/* intro (below banner) */
+.hero.intro{background:var(--bg);color:var(--ink);padding:38px 0 26px}
+.hero.intro:before,.hero.intro:after{display:none}
+.hero.intro h1{font-size:clamp(30px,6vw,48px)}
+.hero.intro h1 em{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero.intro .badge{background:var(--soft);border-color:var(--line);color:var(--ink)}
+.hero.intro .btn.w{background:var(--grad);color:#fff}
+.hero.intro .btn.dis{background:var(--soft);color:var(--mut);border:1px dashed var(--line)}
+.hero.intro .trust{color:var(--mut)}
+.hero.intro p.sub{opacity:1;color:var(--mut)}
+/* theme dialog */
+.tback{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+.tback.open{display:flex}
+.tdlg{background:var(--card);color:var(--ink);border-radius:22px;width:100%;max-width:340px;padding:8px 0;box-shadow:0 30px 70px -20px rgba(0,0,0,.6)}
+.tdlg h3{margin:0;padding:16px 22px 8px;font-size:17px}
+.topt{display:flex;align-items:center;justify-content:space-between;width:100%;border:0;background:none;color:var(--ink);padding:15px 22px;font-size:18px;font-weight:600;cursor:pointer;text-align:left}
+.topt:hover{background:var(--bg2)}
+.topt i{width:22px;height:22px;border-radius:50%;border:2px solid var(--mut);display:inline-block;position:relative}
+.topt.on i{border-color:var(--brand)}.topt.on i:after{content:"";position:absolute;inset:4px;border-radius:50%;background:var(--brand)}
+/* footer like portfolio */
+footer.nf{margin-top:64px;background:#061b33;color:#cfe3f7;border-top:3px solid #0a84ff;border-radius:18px 18px 0 0;padding:34px 0 26px;text-align:center;font-size:14.5px}
+footer.nf .fb{display:inline-flex;align-items:center;gap:10px;font-size:24px;font-weight:800;color:#7dd3fc;text-decoration:none}
+footer.nf .fb img{width:40px;height:40px;border-radius:50%}
+footer.nf .tag{margin:6px 0 16px;color:#e3eefb}
+footer.nf .fl a{color:#38bdf8;text-decoration:none;margin:0 4px}footer.nf .fl a:hover{text-decoration:underline}
+footer.nf .fl{margin:6px 0}footer.nf .fl .s{color:#e3eefb}
+footer.nf hr{border:0;border-top:1px solid #0a4aa8;max-width:520px;margin:20px auto 14px}
+footer.nf .cp{color:#b7c9de;font-size:13.5px}footer.nf .cp b{color:#e3eefb}
+
+#pbar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#fbbf24,#38bdf8);z-index:200}
+#totop{position:fixed;right:16px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;background:var(--grad);color:#fff;font-size:20px;cursor:pointer;box-shadow:0 8px 22px -6px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .25s;z-index:60}
+#totop.show{opacity:1;pointer-events:auto}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
+.sb{display:inline-flex;align-items:center;gap:8px;background:var(--c);color:#fff!important;text-decoration:none;border-radius:14px;padding:10px 14px;font-weight:700;font-size:14.5px}
+.sb i{font-style:normal;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.22);display:grid;place-items:center;font-weight:800;font-size:13px}
+.sb:hover{filter:brightness(1.1);transform:translateY(-2px)}
+.sbs{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.fs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0 4px}
+.fs a{display:inline-flex;align-items:center;gap:6px;color:#fff;background:var(--c);text-decoration:none;border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:700}
+.fs a i{font-style:normal;font-weight:800}
+.dev{display:grid;grid-template-columns:200px 1fr;gap:26px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:26px;box-shadow:var(--shadow)}
+.dev img{width:200px;height:200px;border-radius:50%;object-fit:cover;border:5px solid transparent;background:var(--grad) border-box;box-shadow:0 12px 30px -10px rgba(10,60,200,.5)}
+.dev h3{margin:0;font-size:24px}.dev .role{color:var(--brand);font-weight:800;margin:2px 0 10px}.dev p{color:var(--mut);margin:0 0 12px}
+@media(max-width:700px){.dev{grid-template-columns:1fr;text-align:center}.dev img{margin:0 auto;width:160px;height:160px}.sbs{justify-content:center}}
+.aud{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.aud .card .ic{background:var(--grad);color:#fff}
+.timeline{border-left:3px solid var(--line);margin-left:10px;padding-left:22px}
+.tl{position:relative;margin:0 0 20px}.tl:before{content:"";position:absolute;left:-30px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--grad);border:3px solid var(--bg)}
+.tl b{display:block;font-size:17px}.tl small{color:var(--brand);font-weight:800;letter-spacing:.04em}.tl p{margin:4px 0 0;color:var(--mut)}
+.share{background:var(--soft);border:1px solid var(--line);border-radius:24px;padding:24px;text-align:center}
+.share .btns{justify-content:center;margin-top:10px}
+.btn.o{background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.cmp{width:100%}
+.mq{display:flex;gap:10px;overflow:auto;padding:4px 2px 10px;scroll-snap-type:x mandatory}
+.mq span{flex:none;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:700;font-size:14.5px}
+
+.gwrap{position:relative}
+.gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 18px;scrollbar-width:thin}
+.gi{flex:none;width:212px;scroll-snap-align:center;margin:0;text-align:center;cursor:zoom-in}
+.pf{background:#0b1324;border-radius:32px;padding:7px;box-shadow:var(--shadow);transition:transform .25s}
+.gi:hover .pf{transform:translateY(-4px)}
+.pf img{display:block;width:100%;height:auto;border-radius:25px}
+.gi figcaption{margin-top:10px;font-weight:700;font-size:14.5px}
+.gnav{display:flex;gap:8px;justify-content:flex-end;margin:-6px 0 6px}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.82);display:none;align-items:center;justify-content:center;z-index:300;padding:16px;cursor:zoom-out}
+.lb.open{display:flex}.lb img{max-height:92vh;max-width:92vw;border-radius:22px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.ver{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:700;margin:6px 0 16px}
+.cta .btn.dis{background:rgba(255,255,255,.18);color:#fff;border:1px dashed rgba(255,255,255,.7)}
+.kit{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.kit .card img{width:100%;border-radius:14px;margin-bottom:10px;background:var(--bg2)}
+.kit .card .logoimg{width:96px;height:96px;border-radius:50%}
+.sw{display:flex;gap:8px;margin-top:6px}.sw i{width:34px;height:34px;border-radius:10px;border:1px solid var(--line);display:block}
+.form{display:grid;gap:10px;max-width:560px;margin:0 auto;text-align:left}
+.form input,.form textarea{width:100%;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:12px 14px;font:inherit}
+.form textarea{min-height:110px;resize:vertical}
+.phone .screen.shotscreen{padding:0;min-height:0;background:#000}.phone .screen.shotscreen img{display:block;width:100%;height:auto}
+
+.needs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:18px 0}
+.need{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:6px}
+.need .big{font-size:44px;line-height:1}
+.need h3{margin:4px 0 0;font-size:20px}.need p{margin:0 0 10px;color:var(--mut);flex:1}
+.need .btn{justify-content:center}
+.heart{color:#ef4444}
+nav.links a.l .hi{margin-right:5px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row .btn{padding:10px 14px;font-size:14px;flex:1;justify-content:center}</style></head><body>
 <header class="top"><div class="wrap">
-<a class="logo" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#0369a1"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#lg)"/><path d="M18 46V18h6l16 20V18h6v28h-6L24 26v20z" fill="#fff"/><circle cx="48" cy="16" r="4" fill="#fbbf24"/></svg>Nuur Tech</a>
-<nav class="links" id="nav"><a class="l" href="index.html#features"><span class="en">Features</span><span class="om">Meeshaalee</span></a><a class="l" href="index.html#vision"><span class="en">Vision</span><span class="om">Mul’ata</span></a><a class="l" href="index.html#roadmap"><span class="en">Roadmap</span><span class="om">Karoora</span></a><a class="l" href="index.html#faq"><span class="en">FAQ</span><span class="om">Gaaffii</span></a><a class="l" href="privacy.html"><span class="en">Privacy</span><span class="om">Dhoksaa</span></a><a class="l" href="terms.html"><span class="en">Terms</span><span class="om">Haala</span></a><div class="tools"><button class="ib" onclick="ntLang()" aria-label="Language"><span class="en">🌐 Afaan Oromoo</span><span class="om">🌐 English</span></button><button class="ib" onclick="ntTheme()" aria-label="Theme">◐</button></div></nav>
+<a class="logo" href="index.html"><img src="logo.png" alt="Nuur Tech logo">Nuur Tech</a>
+<nav class="links" id="nav"><a class="l" href="index.html"><span class="hi">🏠</span><span class="en">Home</span><span class="om">Mana</span></a><a class="l" href="index.html#features"><span class="en">Features</span><span class="om">Meeshaalee</span></a><a class="l" href="index.html#vision"><span class="en">Vision</span><span class="om">Mul’ata</span></a><a class="l" href="index.html#roadmap"><span class="en">Roadmap</span><span class="om">Karoora</span></a><a class="l" href="index.html#faq"><span class="en">FAQ</span><span class="om">Gaaffii</span></a><a class="l" href="privacy.html"><span class="en">Privacy</span><span class="om">Dhoksaa</span></a><a class="l on" href="terms.html"><span class="en">Terms</span><span class="om">Haala</span></a><a class="l" href="support.html"><span class="hi">❤</span><span class="en">Support</span><span class="om">Deeggarsa</span></a><div class="tools"><select class="langsel" id="langsel" aria-label="Language" onchange="ntSetLang(this.value)"><option value="om">🌐 Afaan Oromoo</option><option value="en">🌐 English</option></select><button class="ib" onclick="ntThemeOpen()" aria-label="Theme">🎨 <span class="en">Theme</span><span class="om">Bifa</span></button></div></nav>
 <button class="ib burger" onclick="ntMenu()" aria-label="Menu">☰</button>
 </div></header>
 <div class="wrap legal"><aside class="toc"><b><span class="en">Contents</span><span class="om">Qabiyyee</span></b><a href="#s1"><span class="en">Acceptance</span><span class="om">Fudhachuu</span></a><a href="#s2"><span class="en">The service</span><span class="om">Tajaajila</span></a><a href="#s3"><span class="en">Your responsibilities</span><span class="om">Itti gaafatamummaa kee</span></a><a href="#s4"><span class="en">Nuur Locker and App Locker</span><span class="om">Nuur Locker fi App Locker</span></a><a href="#s5"><span class="en">Chat Voice rules</span><span class="om">Seera Chat Voice</span></a><a href="#s6"><span class="en">Information is for guidance only</span><span class="om">Odeeffannoon qajeelfama qofaaf</span></a><a href="#s7"><span class="en">Backups</span><span class="om">Backup</span></a><a href="#s8"><span class="en">Third-party services</span><span class="om">Tajaajila nama biraa</span></a><a href="#s9"><span class="en">Intellectual property</span><span class="om">Qabeenya sammuu</span></a><a href="#s10"><span class="en">Disclaimer and limitation of liability</span><span class="om">Mirkaneessa dhabuu fi daangaa itti gaafatamummaa</span></a><a href="#s11"><span class="en">Termination and changes</span><span class="om">Dhaabuu fi jijjiirama</span></a><a href="#s12"><span class="en">Governing law and contact</span><span class="om">Seera fi qunnamtii</span></a></aside>
@@ -137,10 +239,32 @@ code{background:var(--soft);padding:1px 6px;border-radius:6px;font-size:13px;wor
 <div class="box"><div class="en"><b>In short:</b> use Nuur Tech lawfully and respectfully. You are responsible for your Locker code and your device. Religious, financial and other information is guidance only. The app is provided as is.</div><div class="om"><b>Cuunfaan:</b> Nuur Tech seeraa fi ulfinaan fayyadami. Koodii Locker fi meeshaa kee irratti ati itti gaafatamaa. Odeeffannoon amantaa, maallaqaa fi kan biraa qajeelfama qofa. App akkuma jirutti kennama.</div></div><h2 id="s1">1. <span class="en">Acceptance</span><span class="om">Fudhachuu</span></h2><div class="en"><p>By installing or using Nuur Tech you agree to these Terms and to our <a href='privacy.html'>Privacy Policy</a>. If you do not agree, please do not use the app.</p></div><div class="om"><p>Nuur Tech install gochuun ykn fayyadamuun haala kana fi <a href='privacy.html'>Seera Dhoksaa</a> keenya fudhatta. Yoo hin fudhanne, app hin fayyadamin.</p></div><h2 id="s2">2. <span class="en">The service</span><span class="om">Tajaajila</span></h2><div class="en"><p>Nuur Tech is a free multi-tool app including calendar, prayer times, Qibla, tasbeeh, Nuur Locker and App Locker, documents, money tracking, habits, study tools, exchange rates, QR and file tools, social media tools, Chat Voice, Help AI, backup and a developer gallery. Features may change, be added or be removed as the app grows. Features marked Coming soon are not yet available.</p></div><div class="om"><p>Nuur Tech app meeshaalee baay’ee bilisaa: kaalaandarii, yeroo salaataa, Qibla, tasbeeh, Nuur Locker fi App Locker, dookumantii, qarshii, gochaa, barnoota, sharafa, QR fi faayila, social media, Chat Voice, Help AI, backup fi gallery developer. App yeroo guddatu feature jijjiiramuu, dabalamuu ykn haqamuu danda’a. “Dhiyeenyatti” kan jedhaman amma hin jiran.</p></div><h2 id="s3">3. <span class="en">Your responsibilities</span><span class="om">Itti gaafatamummaa kee</span></h2><div class="en"><ul><li>Use the app lawfully and respectfully.</li><li>Do not reverse engineer, copy, resell or attack the app or its services.</li><li>Do not use the Locker or intruder photo feature to spy on or harm others; protect only your own device and data.</li><li>You are responsible for your device, your Google account and your codes.</li></ul></div><div class="om"><ul><li>App seeraa fi ulfinaan fayyadami.</li><li>App ykn tajaajila isaa hin diigin, hin garagalchin, hin waraanin, hin gurguru.</li><li>Locker ykn suuraa nama seenuu yaale nama biraa sakatta’uuf ykn miidhuuf hin fayyadamin; meeshaa fi daataa kee qofa eegi.</li><li>Meeshaa kee, account Google kee fi koodii kee irratti ati itti gaafatamaa.</li></ul></div><h2 id="s4">4. <span class="en">Nuur Locker and App Locker</span><span class="om">Nuur Locker fi App Locker</span></h2><div class="en"><p>You are solely responsible for remembering your Locker code and for the files you store. We cannot recover forgotten codes or files. Do not store illegal content. App Locker needs special permissions you may grant or revoke at any time, and it may not work on every device because manufacturers restrict background apps.</p></div><div class="om"><p>Koodii Locker yaaduu fi faayila ati kuuftu irratti ati qofti itti gaafatamaa. Koodii ykn faayila irraanfatame deebisuu hin dandeenyu. Qabiyyee seeraan alaa hin kuufin. App Locker hayyama addaa barbaada, yeroo kamiyyuu kennuu ykn deebisuu dandeessa; meeshaa hundarratti hin hojjetu ta’uu danda’a sababni hojjettoonni meeshaa app duubaa daangessu.</p></div><h2 id="s5">5. <span class="en">Chat Voice rules</span><span class="om">Seera Chat Voice</span></h2><div class="en"><p>Be respectful. No harassment, hate, threats, scams, sexual or illegal content, or sharing of other people's private information. Hosts and the developer may remove users or rooms. Live audio is heard by others in the room and you are responsible for what you say. Availability depends on third-party services and may be interrupted.</p></div><div class="om"><p>Ulfina eegi. Roorroo, jibba, sodaachisuu, gowwoomsaa, qabiyyee koflaa ykn seeraan alaa, fi odeeffannoo dhuunfaa nama biraa qooduun dhorkaadha. Hostootaa fi developer fayyadamtoota ykn kutaa balleessuu danda’u. Sagaleen kallattiin nama kutaa sana keessa jiruun dhaga’ama; waan dubbattuuf ati itti gaafatamaa. Argamuun isaa tajaajila nama birootiin kan murtaa’u; addaan citu danda’a.</p></div><h2 id="s6">6. <span class="en">Information is for guidance only</span><span class="om">Odeeffannoon qajeelfama qofaaf</span></h2><div class="en"><ul><li><b>Religious:</b> prayer times, Qibla and azkar are computed or collected in good faith and may differ slightly by method and location. Please confirm with your local mosque or scholar.</li><li><b>Financial:</b> My Money, Iqqub and exchange rates are personal tracking tools, not financial advice. Rates can differ from the real market.</li><li><b>Weather, news and sports</b> come from third parties and may be delayed or inaccurate.</li><li><b>Help AI</b> answers are about using the app and may be incomplete.</li><li><b>Alarms and reminders</b> depend on your phone's settings (battery saver, silent mode, permissions); do not rely on them alone for critical events.</li></ul></div><div class="om"><ul><li><b>Amantaa:</b> yeroo salaataa, Qibla fi azkaarni sirnaan yaadamee ykn walitti qabamee, malaa fi bakkaan xiqqoo addaa ta’uu danda’a. Masjiida ykn ulamaa naannoo keetii wajjin mirkaneeffadhu.</li><li><b>Maallaqa:</b> Qarshii Koo, Iqqub fi sharafni meeshaa hordoffii dhuunfaa dha, gorsa maallaqaa miti. Sharafni gabaa dhugaa irraa addaa ta’uu danda’a.</li><li><b>Haala qilleensaa, oduu fi ispoortii</b> nama biraa irraa dhufa; turuu ykn sirrii hin ta’uu danda’a.</li><li><b>Help AI</b> deebiin isaa fayyadama app irratti; guutuu hin ta’uu danda’a.</li><li><b>Alarmii fi yaadachiisni</b> qindaa’ina bilbila keetiin murtaa’a (battery saver, callisuu, hayyama); taateewwan murteessaaf isaanitti qofa hin hirkatin.</li></ul></div><h2 id="s7">7. <span class="en">Backups</span><span class="om">Backup</span></h2><div class="en"><p>Backup &amp; Restore is provided for convenience. Keep your own extra copies of important data. We are not responsible for loss caused by uninstalling, device failure, account changes or Drive limits.</p></div><div class="om"><p>Backup &amp; Restore mijataa ta’uuf qophaa’e. Daataa barbaachisaa koopii dabalataa ofii kee qabadhu. App balleessuu, meeshaa balleessuu, jijjiirama account ykn daangaa Drive irraa miidhaaf nuti itti hin gaafatamnu.</p></div><h2 id="s8">8. <span class="en">Third-party services</span><span class="om">Tajaajila nama biraa</span></h2><div class="en"><p>The app uses third-party services such as Google, Agora and public data providers. They have their own terms and policies, and we are not responsible for their availability or conduct.</p></div><div class="om"><p>App tajaajila nama biraa akka Google, Agora fi dhiyeessitoota daataa ifaa fayyadama. Isaan seera fi haala ofii qabu; argamuu fi hojii isaaniitiif nuti itti hin gaafatamnu.</p></div><h2 id="s9">9. <span class="en">Intellectual property</span><span class="om">Qabeenya sammuu</span></h2><div class="en"><p>Nuur Tech, its name, design and code belong to Roobee Sabaa Tech and its developer. Content you create (notes, documents, files) remains yours. Developer photos in the gallery may not be copied or reused without permission.</p></div><div class="om"><p>Nuur Tech, maqaan isaa, dizaayiniin fi koodiin isaa kan Roobee Sabaa Tech fi developer isaati. Qabiyyee ati uumte (yaadannoo, dookumantii, faayila) kan kee ta’ee hafa. Suuraalee developer gallery keessa jiran hayyama malee garagalchuu ykn irra deebi’anii fayyadamuun hin danda’amu.</p></div><h2 id="s10">10. <span class="en">Disclaimer and limitation of liability</span><span class="om">Mirkaneessa dhabuu fi daangaa itti gaafatamummaa</span></h2><div class="en"><p>The app is provided “as is” and “as available” without warranties of any kind, express or implied. To the fullest extent allowed by law, the developer is not liable for indirect, incidental or consequential damages, or for lost data, profits or opportunities arising from use of, or inability to use, the app.</p></div><div class="om"><p>App “akkuma jirutti” fi “akkuma argametti” mirkaneessa kamiyyuu malee kennama. Hanga seerri eyyamuun, developer miidhaa al-kallattii, tasaa ykn bu’aa irraa dhufuuf, ykn daataa, bu’aa ykn carraa dhabuuf, fayyadamuu ykn fayyadamuu dhabuu app irraa dhufeef itti hin gaafatamu.</p></div><h2 id="s11">11. <span class="en">Termination and changes</span><span class="om">Dhaabuu fi jijjiirama</span></h2><div class="en"><p>You may stop using the app any time by uninstalling it. We may restrict online features (such as Chat Voice) for people who break these Terms. We may update these Terms as the app evolves; continued use means you accept the new version.</p></div><div class="om"><p>Yeroo kamiyyuu app balleessuun fayyadamuu dhaabuu dandeessa. Warra haala kana cabsan tajaajila online (fknf Chat Voice) irraa daangessuu dandeenya. App yeroo guddatu haala kana haaromsuu dandeenya; itti fufuun fayyadamuun mana haaraa fudhachuu dha.</p></div><h2 id="s12">12. <span class="en">Governing law and contact</span><span class="om">Seera fi qunnamtii</span></h2><div class="en"><p>These Terms are governed by the laws of the Federal Democratic Republic of Ethiopia, without regard to conflict-of-law rules. Contact: <a href='mailto:Robsenmahammed@gmail.com'>Robsenmahammed@gmail.com</a>.</p></div><div class="om"><p>Haalli kun seera Federaalawaa Rippablikii Dimokiraatawaa Itoophiyaatiin bulfama. Qunnamtii: <a href='mailto:Robsenmahammed@gmail.com'>Robsenmahammed@gmail.com</a>.</p></div>
 <p class="meta" style="margin-top:30px"><span class="en">If the two languages ever differ, the English text is the official version.</span><span class="om">Yoo afaan lamaan walirraa adda ta’e, barreeffamni Ingiliffaa isa ofiisaa (official) dha.</span></p>
 </article></div>
-<footer><div class="wrap"><div class="fg">
-<div><a class="logo" href="index.html" style="color:var(--ink)"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#0369a1"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#lg)"/><path d="M18 46V18h6l16 20V18h6v28h-6L24 26v20z" fill="#fff"/><circle cx="48" cy="16" r="4" fill="#fbbf24"/></svg>Nuur Tech</a><p style="margin:10px 0 0"><span class="en">Learn • Organize • Grow. Many tools, one app, in Afaan Oromoo and English.</span><span class="om">Baradhu • Qindeessi • Guddadhu. Meeshaalee baay’ee, app tokko, Afaan Oromoo fi English.</span></p></div>
-<div><h4><span class="en">Product</span><span class="om">Oomisha</span></h4><a href="index.html#features"><span class="en">Features</span><span class="om">Meeshaalee</span></a><a href="index.html#roadmap"><span class="en">Roadmap</span><span class="om">Karoora</span></a><a href="index.html#faq"><span class="en">FAQ</span><span class="om">Gaaffii</span></a></div>
-<div><h4><span class="en">Legal</span><span class="om">Seera</span></h4><a href="privacy.html"><span class="en">Privacy Policy</span><span class="om">Seera Dhoksaa</span></a><a href="terms.html"><span class="en">Terms of Service</span><span class="om">Haala Fayyadama</span></a></div>
-<div><h4><span class="en">Contact</span><span class="om">Qunnamtii</span></h4><a href="mailto:Robsenmahammed@gmail.com">Robsenmahammed@gmail.com</a><a href="index.html#contact"><span class="en">Get in touch</span><span class="om">Nu qunnami</span></a></div>
-</div><div class="copy">&copy; 2026 Roobee Sabaa Tech. Nuur Tech is designed and developed by Robsen Mohammed Ahmed (Roobee Sabaa).</div></div></footer>
-</body></html>
+<footer class="nf"><div class="wrap">
+<a class="fb" href="index.html"><img src="logo.png" alt="">Nuur Tech</a>
+<div class="tag"><span class="en">Learn • Organize • Grow, technology for a better life</span><span class="om">Baradhu • Qindeessi • Guddadhu, teeknooloojii jireenya gaarii tiif</span></div>
+<div class="fl"><a href="index.html"><span class="en">Home</span><span class="om">Mana</span></a> <span class="s">|</span> <a href="index.html#features"><span class="en">Features</span><span class="om">Meeshaalee</span></a> <span class="s">|</span> <a href="privacy.html"><span class="en">Privacy</span><span class="om">Dhoksaa</span></a> <span class="s">|</span> <a href="terms.html"><span class="en">Terms</span><span class="om">Haala</span></a> <span class="s">|</span> <a href="support.html"><span class="en">Support</span><span class="om">Deeggarsa</span></a> <span class="s">|</span> <a href="mailto:Robsenmahammed@gmail.com">Email</a></div>
+<div class="fs"><a  style="--c:#229ED9" href="https://t.me/Roobeesabaatech" target="_blank" rel="noopener" aria-label="Telegram"><i>✈</i><span>Telegram</span></a><a  style="--c:#1877F2" href="https://facebook.com/Roobeesabaatech" target="_blank" rel="noopener" aria-label="Facebook"><i>f</i><span>Facebook</span></a><a  style="--c:#E1306C" href="https://instagram.com/Roobeesabaatech" target="_blank" rel="noopener" aria-label="Instagram"><i>◎</i><span>Instagram</span></a><a  style="--c:#111111" href="https://www.tiktok.com/@Roobeesabaatech" target="_blank" rel="noopener" aria-label="TikTok"><i>♪</i><span>TikTok</span></a><a  style="--c:#24292f" href="https://github.com/Roobeesabaatech" target="_blank" rel="noopener" aria-label="GitHub"><i>&lt;/&gt;</i><span>GitHub</span></a></div>
+<hr><div class="cp">&copy; 2026 <b>Roobee Sabaa Tech</b>. <span class="en">All rights reserved.</span><span class="om">Mirgi hundi eegameera.</span><br><span class="en">Built with</span><span class="om">Kan hojjetame</span> ❤️ <span class="en">by</span><span class="om">kan</span> <b>Robsen Mohammed Ahmed</b></div>
+</div></footer><div class="tback" id="tback" onclick="if(event.target===this)ntThemeClose()"><div class="tdlg" role="dialog" aria-label="Theme"><h3><span class="en">Choose theme</span><span class="om">Bifa filadhu</span></h3><button class="topt" data-t="dark" onclick="ntSetTheme('dark')">Dark<i></i></button><button class="topt" data-t="light" onclick="ntSetTheme('light')">Light<i></i></button><button class="topt" data-t="islamic" onclick="ntSetTheme('islamic')">Islamic<i></i></button><button class="topt" data-t="student" onclick="ntSetTheme('student')">Student<i></i></button></div></div>
+<script>
+(function(){var pb=document.createElement('div');pb.id='pbar';document.body.appendChild(pb);
+var tt=document.createElement('button');tt.id='totop';tt.setAttribute('aria-label','Top');tt.innerHTML='↑';tt.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};document.body.appendChild(tt);
+function sc(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;pb.style.width=(m>0?(h.scrollTop/m*100):0)+'%';tt.classList.toggle('show',h.scrollTop>500)}
+window.addEventListener('scroll',sc,{passive:true});sc();
+document.querySelectorAll('.card,.step,.rc,.tl,.dev,.share').forEach(function(e){e.classList.add('rv')});var els=document.querySelectorAll('.rv');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}else{els.forEach(function(e){e.classList.add('in')})}
+document.querySelectorAll('[data-count]').forEach(function(n){var t=parseInt(n.getAttribute('data-count'),10),s=n.getAttribute('data-suf')||'',o=new IntersectionObserver(function(es){if(es[0].isIntersecting){o.disconnect();var i=0,st=Math.max(1,Math.round(t/30)),iv=setInterval(function(){i+=st;if(i>=t){i=t;clearInterval(iv)}n.textContent=i+s},30)}});o.observe(n)});
+window.ntShare=function(){var u='https://roobeesabaatech.github.io/nuurtech/',t='Nuur Tech';if(navigator.share){navigator.share({title:t,text:t+': Learn • Organize • Grow',url:u}).catch(function(){})}else{ntCopy()}};
+window.ntCopy=function(){var u='https://roobeesabaatech.github.io/nuurtech/',b=document.getElementById('copybtn');function ok(){if(b){var o=b.innerHTML;b.innerHTML='✓';setTimeout(function(){b.innerHTML=o},1500)}}
+if(navigator.clipboard){navigator.clipboard.writeText(u).then(ok,ok)}else{ok()}};
+})();
+</script><script>
+(function(){
+var g=document.getElementById('gal');
+window.ntGal=function(d){if(g)g.scrollBy({left:d*236,behavior:'smooth'})};
+var lb=document.createElement('div');lb.className='lb';lb.innerHTML='<img alt="">';lb.onclick=function(){lb.classList.remove('open')};document.body.appendChild(lb);
+window.ntZoom=function(f){var i=f.querySelector('img');lb.querySelector('img').src=i.src;lb.classList.add('open')};
+document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')});
+window.ntSend=function(ev){ev.preventDefault();var f=ev.target,n=f.elements['n'].value,m=f.elements['m'].value;
+location.href='mailto:Robsenmahammed@gmail.com?subject='+encodeURIComponent('Nuur Tech: message from '+n)+'&body='+encodeURIComponent(m+'\n\n- '+n);return false};
+})();
+</script></body></html>

@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-theme="light"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nuur Tech: Learn, Organize, Grow</title>
+<meta name="description" content="Nuur Tech is a free Android app in Afaan Oromoo and English: Ethiopian calendar, prayer times, Qibla, Nuur Locker, documents, money, study tools, QR and voice rooms.">
+<link rel="icon" href="logo.png" type="image/png">
+<link rel="canonical" href="https://roobeesabaatech.github.io/nuurtech/">
+<meta property="og:title" content="Nuur Tech: Learn, Organize, Grow"><meta property="og:description" content="Nuur Tech is a free Android app in Afaan Oromoo and English: Ethiopian calendar, prayer times, Qibla, Nuur Locker, documents, money, study tools, QR and voice rooms."><meta property="og:type" content="website"><meta property="og:url" content="https://roobeesabaatech.github.io/nuurtech/"><meta property="og:image" content="https://roobeesabaatech.github.io/nuurtech/banner.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0a2a8f">
+<script>(function(){var d=document.documentElement,l=null,t=null,T=['dark','light','islamic','student'];try{l=localStorage.getItem('nt_lang');t=localStorage.getItem('nt_theme')}catch(e){}
+if(!l){l=((navigator.language||'en').toLowerCase().indexOf('om')===0)?'om':'en'}
+if(T.indexOf(t)<0){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}
+d.setAttribute('data-lang',l);d.setAttribute('data-theme',t);
+window.ntSetLang=function(v){l=v;d.setAttribute('data-lang',v);try{localStorage.setItem('nt_lang',v)}catch(e){}};
+window.ntSetTheme=function(v){t=v;d.setAttribute('data-theme',v);try{localStorage.setItem('nt_theme',v)}catch(e){}ntMarkTheme();ntThemeClose()};
+window.ntMarkTheme=function(){var b=document.querySelectorAll('.topt');for(var i=0;i<b.length;i++){b[i].classList.toggle('on',b[i].getAttribute('data-t')===t)}};
+window.ntThemeOpen=function(){ntMarkTheme();document.getElementById('tback').classList.add('open')};
+window.ntThemeClose=function(){document.getElementById('tback').classList.remove('open')};
+window.ntMenu=function(){document.getElementById('nav').classList.toggle('open')};
+document.addEventListener('DOMContentLoaded',function(){var s=document.getElementById('langsel');if(s)s.value=l;ntMarkTheme()});})();</script><style>
+:root{--bg:#f7f9fc;--bg2:#eef3f9;--card:#fff;--ink:#0b1324;--mut:#52607a;--line:#e3e9f2;--brand:#0f766e;--brand2:#0369a1;--grad:linear-gradient(135deg,#0f766e,#0369a1);--accent:#f59e0b;--soft:#e8f7f3;--shadow:0 10px 30px -12px rgba(15,23,42,.18);--r:20px}
+:root[data-theme="dark"]{--bg:#09101e;--bg2:#0d1730;--card:#111b32;--ink:#e8eef9;--mut:#9fb0cc;--line:#1f2d4b;--brand:#2dd4bf;--brand2:#38bdf8;--grad:linear-gradient(135deg,#0d9488,#0369a1);--soft:#0e2a30;--shadow:0 10px 30px -12px rgba(0,0,0,.6)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.65;-webkit-text-size-adjust:100%;overflow-x:hidden}
+a{color:var(--brand2)}img,svg{max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+html[data-lang="om"] .en{display:none!important}html[data-lang="en"] .om{display:none!important}
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:10px;height:62px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.logo svg{width:34px;height:34px;flex:none}
+nav.links{margin-left:auto;display:flex;align-items:center;gap:4px}
+nav.links a.l{color:var(--mut);text-decoration:none;font-size:14.5px;font-weight:600;padding:8px 11px;border-radius:10px}
+nav.links a.l:hover{background:var(--bg2);color:var(--ink)}
+.ib{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;height:38px;min-width:38px;padding:0 11px;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.ib:hover{border-color:var(--brand)}
+.burger{display:none}
+@media(max-width:860px){.burger{display:inline-flex;margin-left:auto}nav.links{position:absolute;left:0;right:0;top:62px;flex-direction:column;align-items:stretch;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px 16px;display:none;margin:0}nav.links.open{display:flex}nav.links a.l{padding:12px}.tools{display:flex;gap:8px;margin-top:6px}}
+@media(min-width:861px){.tools{display:flex;gap:8px;margin-left:8px}}
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--grad);color:#fff;padding:64px 0 78px}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(60px);opacity:.35;pointer-events:none}
+.hero:before{width:380px;height:380px;background:#fbbf24;top:-140px;right:-80px;animation:fl 14s ease-in-out infinite}
+.hero:after{width:320px;height:320px;background:#22d3ee;bottom:-140px;left:-60px;animation:fl 18s ease-in-out infinite reverse}
+@keyframes fl{50%{transform:translate(30px,24px)}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center;z-index:1}
+.badge{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;margin-bottom:16px}
+.hero h1{font-size:clamp(36px,7vw,62px);line-height:1.05;margin:0 0 14px;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#fde68a,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{font-size:clamp(16px,3.2vw,19px);max-width:560px;opacity:.95;margin:0 0 24px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:14px;font-weight:800;text-decoration:none;font-size:15px;border:0;cursor:pointer}
+.btn.w{background:#fff;color:#0f766e}.btn.g{border:1.5px solid rgba(255,255,255,.7);color:#fff}
+.btn.b{background:var(--grad);color:#fff}
+.btn.dis{background:rgba(255,255,255,.18);color:#fff;border:1px dashed rgba(255,255,255,.6);cursor:default}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:13.5px;font-weight:600;opacity:.95}
+/* phone */
+.phone{justify-self:center;width:250px;border-radius:38px;background:#0b1324;padding:10px;box-shadow:0 30px 60px -20px rgba(0,0,0,.55);transform:rotate(3deg)}
+.screen{border-radius:30px;background:var(--bg);color:var(--ink);padding:14px 12px 16px;min-height:420px;overflow:hidden}
+.sbar{height:6px;width:70px;background:#0b1324;opacity:.15;border-radius:6px;margin:0 auto 12px}
+.pg{font-size:13px;font-weight:800;margin-bottom:2px}.ps{font-size:11px;color:var(--mut);margin-bottom:10px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:9px 10px;margin-bottom:8px;display:flex;gap:9px;align-items:center;font-size:12px}
+.pc i{font-style:normal;width:30px;height:30px;border-radius:9px;background:var(--soft);display:grid;place-items:center;font-size:16px;flex:none}
+.pc b{display:block;font-size:12.5px}.pc span{color:var(--mut);font-size:10.5px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.phone{transform:none;width:230px}}
+/* sections */
+section{padding:60px 0 8px}
+.eyebrow{color:var(--brand);font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+h2{font-size:clamp(26px,5vw,38px);line-height:1.15;margin:0 0 10px;letter-spacing:-.02em}
+.lead{color:var(--mut);max-width:720px;margin:0 0 26px;font-size:17px}
+.center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}
+.strip{background:var(--card);border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;padding:22px 20px}
+.stat{text-align:center}.stat b{display:block;font-size:30px;letter-spacing:-.02em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}.stat span{color:var(--mut);font-size:13.5px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 15px;font-weight:700;font-size:14px;cursor:pointer}
+.chip.on{background:var(--grad);color:#fff;border-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card .ic{font-size:26px;width:50px;height:50px;border-radius:15px;background:var(--soft);display:grid;place-items:center;margin-bottom:12px}
+.card h3{margin:0 0 5px;font-size:18px}.card p{margin:0;color:var(--mut);font-size:14.8px}
+.card.hide{display:none}
+.soon{display:inline-block;margin-left:6px;font-size:11px;font-weight:800;background:var(--accent);color:#1f1300;border-radius:999px;padding:2px 9px;vertical-align:middle}
+.spot{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;margin:26px 0}
+.spot.rev .sp-t{order:2}
+.sp-t h3{font-size:26px;margin:0 0 8px;letter-spacing:-.01em}
+.sp-t p{color:var(--mut);margin:0 0 12px}
+ul.ck{list-style:none;margin:0;padding:0}ul.ck li{padding:6px 0 6px 30px;position:relative;color:var(--ink);font-size:15.5px}
+ul.ck li:before{content:"✓";position:absolute;left:0;top:6px;width:21px;height:21px;border-radius:50%;background:var(--soft);color:var(--brand);font-weight:900;font-size:12px;display:grid;place-items:center}
+.sp-v{background:var(--grad);border-radius:26px;min-height:240px;display:grid;place-items:center;color:#fff;font-size:76px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.sp-v small{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-size:13px;font-weight:700;opacity:.9}
+@media(max-width:760px){.spot{grid-template-columns:1fr}.spot.rev .sp-t{order:0}}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;position:relative}
+.step:before{counter-increment:s;content:counter(s);width:36px;height:36px;border-radius:12px;background:var(--grad);color:#fff;font-weight:800;display:grid;place-items:center;margin-bottom:10px}
+.step h3{margin:0 0 4px;font-size:18px}.step p{margin:0;color:var(--mut);font-size:14.8px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.road{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.rc h3{margin:0 0 8px;font-size:17px;display:flex;align-items:center;gap:8px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--brand)}.dot.n{background:var(--accent)}.dot.f{background:#8b5cf6}
+.rc ul{margin:0;padding-left:20px;color:var(--mut);font-size:15px}.rc li{margin:4px 0}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:10px 0;padding:0 18px}
+.faq summary{cursor:pointer;font-weight:700;padding:15px 0;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";font-size:22px;color:var(--brand);line-height:1}
+.faq details[open] summary:after{content:"–"}.faq details p{margin:0 0 15px;color:var(--mut)}
+.cta{background:var(--grad);color:#fff;border-radius:28px;padding:38px 26px;text-align:center;margin:20px 0 6px}
+.cta h2{color:#fff}.cta p{opacity:.95;max-width:560px;margin:0 auto 18px}
+.cta .btns{justify-content:center}
+footer{margin-top:64px;border-top:1px solid var(--line);background:var(--card);padding:36px 0 30px;color:var(--mut);font-size:14.5px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:24px}
+.fg h4{margin:0 0 8px;color:var(--ink);font-size:14px}.fg a{display:block;color:var(--mut);text-decoration:none;padding:3px 0}.fg a:hover{color:var(--brand)}
+.copy{border-top:1px solid var(--line);margin-top:22px;padding-top:16px;font-size:13.5px}
+@media(max-width:760px){.fg{grid-template-columns:1fr 1fr}}
+/* legal */
+.legal{display:grid;grid-template-columns:240px 1fr;gap:34px;padding:34px 0 0;align-items:start}
+.toc{position:sticky;top:80px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;font-size:14px;max-height:calc(100vh - 100px);overflow:auto}
+.toc b{display:block;margin-bottom:6px}.toc a{display:block;color:var(--mut);text-decoration:none;padding:4px 6px;border-radius:8px}.toc a:hover{background:var(--bg2);color:var(--ink)}
+.doc h1{font-size:clamp(30px,6vw,44px);margin:0 0 4px;letter-spacing:-.02em}.doc h2{font-size:22px;margin:34px 0 8px}
+.doc p,.doc li{color:var(--ink)}.doc ul{padding-left:22px}.doc li{margin:4px 0}
+.meta{color:var(--mut);font-size:14px;margin:0 0 16px}
+.box{background:var(--soft);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:16px;padding:14px 16px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:12px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:var(--soft);font-size:12.5px;text-transform:uppercase;letter-spacing:.04em}
+code{background:var(--soft);padding:1px 6px;border-radius:6px;font-size:13px;word-break:break-all}
+@media(max-width:860px){.legal{grid-template-columns:1fr}.toc{position:static;max-height:none;display:flex;flex-wrap:wrap;gap:6px}.toc b{width:100%}.toc a{background:var(--bg2);padding:5px 10px;border-radius:999px;font-size:13px}}
+.notfound{min-height:60vh;display:grid;place-items:center;text-align:center;padding:40px 0}
+.notfound h1{font-size:90px;margin:0;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+:root[data-theme="dark"]{--bg:#060b16;--bg2:#0b1424;--card:#0e1626;--ink:#e8eef9;--mut:#9fb0cc;--line:#1a2740;--brand:#38bdf8;--brand2:#60a5fa;--grad:linear-gradient(135deg,#0a6cff,#0b3fa8);--soft:#0f1f38;--shadow:0 10px 30px -12px rgba(0,0,0,.7)}
+:root[data-theme="islamic"]{--bg:#fbf5ea;--bg2:#f4ead6;--card:#fffdf8;--ink:#2b1d0a;--mut:#6b5a40;--line:#eadfc7;--brand:#15803d;--brand2:#a16207;--grad:linear-gradient(135deg,#166534,#a16207);--accent:#ca8a04;--soft:#f1f7e8}
+:root[data-theme="student"]{--bg:#f0fbf4;--bg2:#e2f6ea;--card:#ffffff;--ink:#0f2a1c;--mut:#486a58;--line:#d3ecdd;--brand:#0e9f6e;--brand2:#2563eb;--grad:linear-gradient(135deg,#2563eb,#0e9f6e);--soft:#e6f8ee}
+/* header like banner mock */
+header.top{background:var(--card)}
+header.top .wrap{max-width:1240px;height:68px}
+.logo img{width:44px;height:44px;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+nav.links a.l.on{background:var(--grad);color:#fff}
+nav.links a.l .hi{margin-right:5px}
+.langsel{appearance:none;-webkit-appearance:none;border:1px solid var(--line);background:var(--card) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6'><path d='M1 1l4 4 4-4' fill='none' stroke='%23888' stroke-width='1.6'/></svg>") no-repeat right 12px center;color:var(--ink);border-radius:999px;height:38px;padding:0 32px 0 14px;font-weight:700;font-size:13.5px;cursor:pointer}
+/* banner */
+.banner{background:#0a2a8f;line-height:0}
+.banner img{display:block;width:100%;height:auto;max-width:1600px;margin:0 auto}
+/* intro (below banner) */
+.hero.intro{background:var(--bg);color:var(--ink);padding:38px 0 26px}
+.hero.intro:before,.hero.intro:after{display:none}
+.hero.intro h1{font-size:clamp(30px,6vw,48px)}
+.hero.intro h1 em{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero.intro .badge{background:var(--soft);border-color:var(--line);color:var(--ink)}
+.hero.intro .btn.w{background:var(--grad);color:#fff}
+.hero.intro .btn.dis{background:var(--soft);color:var(--mut);border:1px dashed var(--line)}
+.hero.intro .trust{color:var(--mut)}
+.hero.intro p.sub{opacity:1;color:var(--mut)}
+/* theme dialog */
+.tback{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+.tback.open{display:flex}
+.tdlg{background:var(--card);color:var(--ink);border-radius:22px;width:100%;max-width:340px;padding:8px 0;box-shadow:0 30px 70px -20px rgba(0,0,0,.6)}
+.tdlg h3{margin:0;padding:16px 22px 8px;font-size:17px}
+.topt{display:flex;align-items:center;justify-content:space-between;width:100%;border:0;background:none;color:var(--ink);padding:15px 22px;font-size:18px;font-weight:600;cursor:pointer;text-align:left}
+.topt:hover{background:var(--bg2)}
+.topt i{width:22px;height:22px;border-radius:50%;border:2px solid var(--mut);display:inline-block;position:relative}
+.topt.on i{border-color:var(--brand)}.topt.on i:after{content:"";position:absolute;inset:4px;border-radius:50%;background:var(--brand)}
+/* footer like portfolio */
+footer.nf{margin-top:64px;background:#061b33;color:#cfe3f7;border-top:3px solid #0a84ff;border-radius:18px 18px 0 0;padding:34px 0 26px;text-align:center;font-size:14.5px}
+footer.nf .fb{display:inline-flex;align-items:center;gap:10px;font-size:24px;font-weight:800;color:#7dd3fc;text-decoration:none}
+footer.nf .fb img{width:40px;height:40px;border-radius:50%}
+footer.nf .tag{margin:6px 0 16px;color:#e3eefb}
+footer.nf .fl a{color:#38bdf8;text-decoration:none;margin:0 4px}footer.nf .fl a:hover{text-decoration:underline}
+footer.nf .fl{margin:6px 0}footer.nf .fl .s{color:#e3eefb}
+footer.nf hr{border:0;border-top:1px solid #0a4aa8;max-width:520px;margin:20px auto 14px}
+footer.nf .cp{color:#b7c9de;font-size:13.5px}footer.nf .cp b{color:#e3eefb}
+
+#pbar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#fbbf24,#38bdf8);z-index:200}
+#totop{position:fixed;right:16px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;background:var(--grad);color:#fff;font-size:20px;cursor:pointer;box-shadow:0 8px 22px -6px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .25s;z-index:60}
+#totop.show{opacity:1;pointer-events:auto}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
+.sb{display:inline-flex;align-items:center;gap:8px;background:var(--c);color:#fff!important;text-decoration:none;border-radius:14px;padding:10px 14px;font-weight:700;font-size:14.5px}
+.sb i{font-style:normal;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.22);display:grid;place-items:center;font-weight:800;font-size:13px}
+.sb:hover{filter:brightness(1.1);transform:translateY(-2px)}
+.sbs{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.fs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0 4px}
+.fs a{display:inline-flex;align-items:center;gap:6px;color:#fff;background:var(--c);text-decoration:none;border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:700}
+.fs a i{font-style:normal;font-weight:800}
+.dev{display:grid;grid-template-columns:200px 1fr;gap:26px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:26px;box-shadow:var(--shadow)}
+.dev img{width:200px;height:200px;border-radius:50%;object-fit:cover;border:5px solid transparent;background:var(--grad) border-box;box-shadow:0 12px 30px -10px rgba(10,60,200,.5)}
+.dev h3{margin:0;font-size:24px}.dev .role{color:var(--brand);font-weight:800;margin:2px 0 10px}.dev p{color:var(--mut);margin:0 0 12px}
+@media(max-width:700px){.dev{grid-template-columns:1fr;text-align:center}.dev img{margin:0 auto;width:160px;height:160px}.sbs{justify-content:center}}
+.aud{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.aud .card .ic{background:var(--grad);color:#fff}
+.timeline{border-left:3px solid var(--line);margin-left:10px;padding-left:22px}
+.tl{position:relative;margin:0 0 20px}.tl:before{content:"";position:absolute;left:-30px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--grad);border:3px solid var(--bg)}
+.tl b{display:block;font-size:17px}.tl small{color:var(--brand);font-weight:800;letter-spacing:.04em}.tl p{margin:4px 0 0;color:var(--mut)}
+.share{background:var(--soft);border:1px solid var(--line);border-radius:24px;padding:24px;text-align:center}
+.share .btns{justify-content:center;margin-top:10px}
+.btn.o{background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.cmp{width:100%}
+.mq{display:flex;gap:10px;overflow:auto;padding:4px 2px 10px;scroll-snap-type:x mandatory}
+.mq span{flex:none;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:700;font-size:14.5px}
+
+.gwrap{position:relative}
+.gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 18px;scrollbar-width:thin}
+.gi{flex:none;width:212px;scroll-snap-align:center;margin:0;text-align:center;cursor:zoom-in}
+.pf{background:#0b1324;border-radius:32px;padding:7px;box-shadow:var(--shadow);transition:transform .25s}
+.gi:hover .pf{transform:translateY(-4px)}
+.pf img{display:block;width:100%;height:auto;border-radius:25px}
+.gi figcaption{margin-top:10px;font-weight:700;font-size:14.5px}
+.gnav{display:flex;gap:8px;justify-content:flex-end;margin:-6px 0 6px}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.82);display:none;align-items:center;justify-content:center;z-index:300;padding:16px;cursor:zoom-out}
+.lb.open{display:flex}.lb img{max-height:92vh;max-width:92vw;border-radius:22px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.ver{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:700;margin:6px 0 16px}
+.cta .btn.dis{background:rgba(255,255,255,.18);color:#fff;border:1px dashed rgba(255,255,255,.7)}
+.kit{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.kit .card img{width:100%;border-radius:14px;margin-bottom:10px;background:var(--bg2)}
+.kit .card .logoimg{width:96px;height:96px;border-radius:50%}
+.sw{display:flex;gap:8px;margin-top:6px}.sw i{width:34px;height:34px;border-radius:10px;border:1px solid var(--line);display:block}
+.form{display:grid;gap:10px;max-width:560px;margin:0 auto;text-align:left}
+.form input,.form textarea{width:100%;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:12px 14px;font:inherit}
+.form textarea{min-height:110px;resize:vertical}
+.phone .screen.shotscreen{padding:0;min-height:0;background:#000}.phone .screen.shotscreen img{display:block;width:100%;height:auto}
+
+.needs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:18px 0}
+.need{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:6px}
+.need .big{font-size:44px;line-height:1}
+.need h3{margin:4px 0 0;font-size:20px}.need p{margin:0 0 10px;color:var(--mut);flex:1}
+.need .btn{justify-content:center}
+.heart{color:#ef4444}
+nav.links a.l .hi{margin-right:5px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row .btn{padding:10px 14px;font-size:14px;flex:1;justify-content:center}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Nuur Tech", "operatingSystem": "Android 7.0+", "applicationCategory": "UtilitiesApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Robsen Mohammed Ahmed"}, "inLanguage": ["om", "en"], "description": "Android app in Afaan Oromoo and English with calendar, prayer times, Locker, documents, money, study tools and voice rooms."}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Nuur Tech free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Nuur Tech is free to use and shows no third-party ads."}}, {"@type": "Question", "name": "Which phones does it work on?", "acceptedAnswer": {"@type": "Answer", "text": "Android 7.0 and higher, including low-memory Android Go phones."}}, {"@type": "Question", "name": "Does it need internet?", "acceptedAnswer": {"@type": "Answer", "text": "Most tools (calendar, tasbeeh, notes, tasks, Locker, documents, Help AI) work offline. Weather, news, exchange rates, Chat Voice, Google sign-in and backup need internet."}}, {"@type": "Question", "name": "Is my data safe?", "acceptedAnswer": {"@type": "Answer", "text": "Your notes, tasks, money, habits, documents and Locker stay on your device. We do not sell data. See the Privacy Policy for details."}}, {"@type": "Question", "name": "I forgot my Locker code. Can you recover it?", "acceptedAnswer": {"@type": "Answer", "text": "No. For your privacy we cannot recover codes or files, so keep a safe reminder of your code and back up what matters."}}, {"@type": "Question", "name": "How do I back up my data?", "acceptedAnswer": {"@type": "Answer", "text": "Open Backup & Restore, sign in with Google, and back up to your private Drive app folder, or save a backup file. Only Nuur Tech can see that folder."}}, {"@type": "Question", "name": "How do I delete my data?", "acceptedAnswer": {"@type": "Answer", "text": "Uninstall the app to remove local data, and delete any Drive backup from Google Drive \u2192 Manage apps \u2192 Nuur Tech. See the Privacy Policy for all steps."}}, {"@type": "Question", "name": "Which languages are supported?", "acceptedAnswer": {"@type": "Answer", "text": "Afaan Oromoo and English, and you can switch any time in the app."}}, {"@type": "Question", "name": "Where is the Play Store link?", "acceptedAnswer": {"@type": "Answer", "text": "Nuur Tech is preparing for Google Play. This page will show the link as soon as it is live."}}]}</script></head><body>
+<header class="top"><div class="wrap">
+<a class="logo" href="index.html"><img src="logo.png" alt="Nuur Tech logo">Nuur Tech</a>
+<nav class="links" id="nav"><a class="l on" href="index.html"><span class="hi">🏠</span><span class="en">Home</span><span class="om">Mana</span></a><a class="l" href="#features"><span class="en">Features</span><span class="om">Meeshaalee</span></a><a class="l" href="#vision"><span class="en">Vision</span><span class="om">Mul’ata</span></a><a class="l" href="#roadmap"><span class="en">Roadmap</span><span class="om">Karoora</span></a><a class="l" href="#faq"><span class="en">FAQ</span><span class="om">Gaaffii</span></a><a class="l" href="privacy.html"><span class="en">Privacy</span><span class="om">Dhoksaa</span></a><a class="l" href="terms.html"><span class="en">Terms</span><span class="om">Haala</span></a><a class="l" href="support.html"><span class="hi">❤</span><span class="en">Support</span><span class="om">Deeggarsa</span></a><div class="tools"><select class="langsel" id="langsel" aria-label="Language" onchange="ntSetLang(this.value)"><option value="om">🌐 Afaan Oromoo</option><option value="en">🌐 English</option></select><button class="ib" onclick="ntThemeOpen()" aria-label="Theme">🎨 <span class="en">Theme</span><span class="om">Bifa</span></button></div></nav>
+<button class="ib burger" onclick="ntMenu()" aria-label="Menu">☰</button>
+</div></header>
+
+<div class="banner"><picture><source media="(max-width:640px)" srcset="banner-800.jpg"><img src="banner.jpg" alt="Nuur Tech by Roobee Sabaa Tech: technology for a better life" width="1600" height="728"></picture></div>
+<div class="hero intro"><div class="wrap"><div>
+<span class="badge">🇪🇹 <span class="en">Made in Ethiopia</span><span class="om">Itoophiyaa keessatti kan hojjetame</span></span>
+<h1><span class="en">Your whole day,<br><em>one app.</em></span><span class="om">Guyyaa kee guutuu,<br><em>app tokko keessa.</em></span></h1>
+<p class="sub"><span class="en">Nuur Tech brings faith, study, money, privacy, productivity and community together, in Afaan Oromoo and English.</span><span class="om">Nuur Tech amantaa, barnoota, qarshii, dhoksaa, oomisha fi hawaasa walitti fida; Afaan Oromoo fi English.</span></p>
+<div class="btns"><a class="btn w" href="#features"><span class="en">Explore features</span><span class="om">Meeshaalee ilaali</span> →</a><span class="btn dis">▶ <span class="en">Google Play · coming soon</span><span class="om">Google Play · dhiyeenyatti</span></span></div>
+<div class="trust"><span>✓ <span class="en">Free</span><span class="om">Bilisaa</span></span><span>✓ <span class="en">No ads</span><span class="om">Ads hin qabu</span></span><span>✓ <span class="en">Works offline</span><span class="om">Internet malee hojjeta</span></span><span>✓ <span class="en">Your data stays with you</span><span class="om">Daataan kee si bira jira</span></span></div>
+</div><div class="phone"><div class="screen shotscreen"><img src="shot-home.jpg" alt="Nuur Tech home screen" width="480" height="1012"></div></div></div></div>
+
+<div class="strip"><div class="wrap">
+<div class="stat"><b data-count="20" data-suf="+">20+</b><span><span class="en">tools in one app</span><span class="om">meeshaalee app tokko keessa</span></span></div>
+<div class="stat"><b>2</b><span><span class="en">languages</span><span class="om">afaan</span></span></div>
+<div class="stat"><b>0</b><span><span class="en">ads, ever</span><span class="om">ads gonkumaa</span></span></div>
+<div class="stat"><b>100%</b><span><span class="en">private by design</span><span class="om">dhoksaa jalqabumaa</span></span></div>
+</div></div>
+
+<div class="wrap">
+<section id="features"><div class="eyebrow"><span class="en">Features</span><span class="om">Meeshaalee</span></div>
+<h2><span class="en">Everything you need, in one place</span><span class="om">Waan barbaaddu hundi bakka tokkotti</span></h2>
+<p class="lead"><span class="en">Filter by what matters to you. More tools are added with every update.</span><span class="om">Waan si barbaachisu filadhu. Haaromsa hundaan meeshaaleen haaraan dabalamu.</span></p>
+<div class="chips"><button class="chip on" data-f="all"><span class="en">All</span><span class="om">Hunda</span></button><button class="chip" data-f="faith"><span class="en">Faith</span><span class="om">Amantaa</span></button><button class="chip" data-f="privacy"><span class="en">Privacy</span><span class="om">Dhoksaa</span></button><button class="chip" data-f="money"><span class="en">Money</span><span class="om">Qarshii</span></button><button class="chip" data-f="study"><span class="en">Study</span><span class="om">Barnoota</span></button><button class="chip" data-f="prod"><span class="en">Productivity</span><span class="om">Oomisha</span></button><button class="chip" data-f="tools"><span class="en">Tools</span><span class="om">Meeshaalee</span></button><button class="chip" data-f="comm"><span class="en">Community</span><span class="om">Hawaasa</span></button><button class="chip" data-f="soon"><span class="en">Coming soon</span><span class="om">Dhiyeenyatti</span></button></div>
+<div class="grid" id="grid"><div class="card" data-cat="faith"><div class="ic">📅</div><h3><span class="en">Ethiopian Calendar</span><span class="om">Kaalaandarii Itoophiyaa</span></h3><p><span class="en">Ethiopian, Gregorian and Hijri dates side by side, a date converter, holidays, agenda, weather, news and football leagues.</span><span class="om">Guyyaa Itoophiyaa, Gregorian fi Hijri wal-bira, jijjiirraa guyyaa, ayyaana, sagantaa, haala qilleensaa, oduu fi ispoortii.</span></p></div><div class="card" data-cat="faith"><div class="ic">🕌</div><h3><span class="en">Prayer Times & Azan</span><span class="om">Yeroo Salaataa fi Azaan</span></h3><p><span class="en">Accurate prayer times for where you are, azan alerts, and automatic silent mode during prayer.</span><span class="om">Yeroo salaataa bakka jirtutti, beeksisa azaan, fi yeroo salaataa bilbila callisisuu.</span></p></div><div class="card" data-cat="faith"><div class="ic">🧭</div><h3><span class="en">Qibla Direction</span><span class="om">Kallattii Qiblaa</span></h3><p><span class="en">Find the Qibla anywhere with your phone's sensors.</span><span class="om">Kallattii Qiblaa bakka kamittiyyuu meeshaa bilbilaa fayyadamuun argadhu.</span></p></div><div class="card" data-cat="faith"><div class="ic">📿</div><h3><span class="en">E-Tasbeeh & Islamic Tools</span><span class="om">E-Tasbeeh fi Meeshaalee Islaamaa</span></h3><p><span class="en">Digital tasbeeh counter, Khatm Qur'an tracker, Muslim azkar and salawat in one place.</span><span class="om">Tasbeeh dijitaalaa, Khatmu Qur'aanaa, azkaara fi salawaata bakka tokkotti.</span></p></div><div class="card" data-cat="privacy"><div class="ic">🔐</div><h3><span class="en">Nuur Locker</span><span class="om">Nuur Locker</span></h3><p><span class="en">A private vault for photos, videos, audio, documents, notes, contacts and passwords, with PIN, pattern, password or fingerprint.</span><span class="om">Kuusaa dhoksaa suuraa, viidiyoo, sagalee, dookumantii, yaadannoo, lakkoofsa bilbilaa fi password; PIN, pattern, password ykn quba-maxxansaan.</span></p></div><div class="card" data-cat="privacy"><div class="ic">🛡️</div><h3><span class="en">App Locker & Intruder Photo</span><span class="om">App Locker fi Suuraa Nama Seenuu Yaale</span></h3><p><span class="en">Lock other apps, and get a photo of anyone who enters a wrong code three times. Plus a Decoy Locker and a private browser.</span><span class="om">App biroo cufi; yeroo sadii dogoggoree suuraa nama seenuu yaale argadhu. Decoy Locker fi browser dhoksaas jira.</span></p></div><div class="card" data-cat="money"><div class="ic">💰</div><h3><span class="en">My Money & Iqqub</span><span class="om">Qarshii Koo fi Iqqub</span></h3><p><span class="en">Track income, spending and budget. Iqqub support included.</span><span class="om">Galii, baasii fi bajata hordofi. Iqqubas keessatti argama.</span></p></div><div class="card" data-cat="money"><div class="ic">💱</div><h3><span class="en">Exchange Rates</span><span class="om">Sharafa</span></h3><p><span class="en">Official and black-market exchange rates at a glance.</span><span class="om">Sharafa sirnaa fi gabaa gurraachaa ilaaltuu tokkoon.</span></p></div><div class="card" data-cat="study"><div class="ic">🎓</div><h3><span class="en">Study Tools</span><span class="om">Meeshaalee Barnootaa</span></h3><p><span class="en">Focus timer, GPA calculator and class timetable for students.</span><span class="om">Yeroo xiyyeeffannaa, herrega GPA fi sagantaa barnootaa barattootaaf.</span></p></div><div class="card" data-cat="study"><div class="ic">📄</div><h3><span class="en">Document</span><span class="om">Document</span></h3><p><span class="en">Create and edit Word, Sheet, Slide and PDF documents on your phone.</span><span class="om">Word, Sheet, Slide fi PDF bilbila kee irratti uumi, gulaali.</span></p></div><div class="card" data-cat="prod"><div class="ic">✅</div><h3><span class="en">Tasks, Reminders & Notes</span><span class="om">Hojii, Yaadachiisa fi Yaadannoo</span></h3><p><span class="en">Plan your day, get reminders, keep notes and receive daily tips.</span><span class="om">Guyyaa kee qindeessi, yaadachiisa fudhadhu, yaadannoo qabadhu, gorsa guyyaa argadhu.</span></p></div><div class="card" data-cat="prod"><div class="ic">🔥</div><h3><span class="en">Good Habits</span><span class="om">Gochaa Gaarii</span></h3><p><span class="en">Build daily streaks and keep good habits going.</span><span class="om">Guyyaa guyyaan gochaa gaarii itti fufsiisi.</span></p></div><div class="card" data-cat="prod"><div class="ic">☁️</div><h3><span class="en">Backup & Restore</span><span class="om">Backup fi Restore</span></h3><p><span class="en">Back up to your own private Google Drive app folder, or save to a file.</span><span class="om">Daataa kee Google Drive kee keessatti bakka dhoksaa ykn faayila tokkootti olkaa’i.</span></p></div><div class="card" data-cat="tools"><div class="ic">🔳</div><h3><span class="en">Smart QR & File Hub</span><span class="om">Smart QR & File Hub</span></h3><p><span class="en">Create and scan QR codes with the built-in camera scanner and share files.</span><span class="om">QR uumi, kaameraa app keessaa fayyadamee scan godhi, faayila qoodi.</span></p></div><div class="card" data-cat="tools"><div class="ic">📣</div><h3><span class="en">Social Media Studio</span><span class="om">Social Media Studio</span></h3><p><span class="en">Captions, bio ideas and a post planner for creators.</span><span class="om">Caption, yaada bio fi karoora poostii uumtootaaf.</span></p></div><div class="card" data-cat="comm"><div class="ic">🎙️</div><h3><span class="en">Chat Voice</span><span class="om">Chat Voice</span></h3><p><span class="en">Join live voice rooms: talk, listen and learn together.</span><span class="om">Kutaalee sagalee kallattiin seeni: haasa’i, dhaggeeffadhu, wajjin baradhu.</span></p></div><div class="card" data-cat="comm"><div class="ic">🤖</div><h3><span class="en">Help AI</span><span class="om">Help AI</span></h3><p><span class="en">Ask in plain Afaan Oromoo or English and get step-by-step help. Works offline.</span><span class="om">Afaan Oromoo ykn English ifatti gaafadhu; deebii tarkaanfiidhaan argadhu. Internet malee hojjeta.</span></p></div><div class="card" data-cat="comm"><div class="ic">🖼️</div><h3><span class="en">Developer Gallery</span><span class="om">Gaalarii Developer</span></h3><p><span class="en">Developer photos, downloaded once and viewable offline.</span><span class="om">Suuraalee developer yeroo tokko buufamee internet malee ilaalama.</span></p></div><div class="card" data-cat="soon"><div class="ic">🚀</div><h3>AI Tech &amp; Code Lab<span class="soon"><span class="en">Coming soon</span><span class="om">Dhiyeenyatti</span></span></h3><p><span class="en">A future home for AI and coding tools. We ship it only when it is genuinely useful.</span><span class="om">Gara fuulduraatti bakka meeshaalee AI fi koodii. Yeroo dhugaadhaan fayyadu qofa dhiyaata.</span></p></div></div></section>
+
+<section id="preview"><div class="eyebrow"><span class="en">Preview</span><span class="om">Ilaali</span></div><h2><span class="en">See Nuur Tech in action</span><span class="om">Nuur Tech hojii irratti ilaali</span></h2>
+<p class="lead"><span class="en">Real screenshots from the app. Tap a screen to enlarge it.</span><span class="om">Suuraalee dhugaa app keessaa. Suuraa tuqiitii bal’isii ilaali.</span></p>
+<div class="gnav"><button class="ib" onclick="ntGal(-1)" aria-label="Prev">←</button><button class="ib" onclick="ntGal(1)" aria-label="Next">→</button></div>
+<div class="gal" id="gal"><figure class="gi" onclick="ntZoom(this)"><div class="pf"><img src="shot-home.jpg" loading="lazy" alt="Home: all tools" width="480" height="1000"></div><figcaption><span class="en">Home: all tools</span><span class="om">Fuula Home: meeshaalee hunda</span></figcaption></figure><figure class="gi" onclick="ntZoom(this)"><div class="pf"><img src="shot-tools.jpg" loading="lazy" alt="QR, Social, Chat Voice" width="480" height="1000"></div><figcaption><span class="en">QR, Social, Chat Voice</span><span class="om">QR, Social, Chat Voice</span></figcaption></figure><figure class="gi" onclick="ntZoom(this)"><div class="pf"><img src="shot-prayer.jpg" loading="lazy" alt="Prayer times and azan" width="480" height="1000"></div><figcaption><span class="en">Prayer times and azan</span><span class="om">Yeroo salaataa fi azaan</span></figcaption></figure><figure class="gi" onclick="ntZoom(this)"><div class="pf"><img src="shot-calendar.jpg" loading="lazy" alt="Ethiopian Calendar" width="480" height="1000"></div><figcaption><span class="en">Ethiopian Calendar</span><span class="om">Kaalaandarii Itoophiyaa</span></figcaption></figure><figure class="gi" onclick="ntZoom(this)"><div class="pf"><img src="shot-locker.jpg" loading="lazy" alt="Nuur Locker (dark mode)" width="480" height="1000"></div><figcaption><span class="en">Nuur Locker (dark mode)</span><span class="om">Nuur Locker (dark mode)</span></figcaption></figure><figure class="gi" onclick="ntZoom(this)"><div class="pf"><img src="shot-study.jpg" loading="lazy" alt="Study Plan" width="480" height="1000"></div><figcaption><span class="en">Study Plan</span><span class="om">Karoora Barnootaa</span></figcaption></figure><figure class="gi" onclick="ntZoom(this)"><div class="pf"><img src="shot-qibla.jpg" loading="lazy" alt="Qibla compass" width="480" height="1000"></div><figcaption><span class="en">Qibla compass</span><span class="om">Kompaasii Qiblaa</span></figcaption></figure></div></section>
+
+<section id="spotlight"><div class="eyebrow"><span class="en">Spotlight</span><span class="om">Kan addaa</span></div>
+<h2><span class="en">Built around real life</span><span class="om">Jireenya dhugaa irratti kan hundaa'e</span></h2>
+
+<div class="spot"><div class="sp-t"><h3><span class="en">Nuur Locker: your private vault</span><span class="om">Nuur Locker: kuusaa dhoksaa kee</span></h3>
+<p><span class="en">Keep what is personal truly personal, protected by a code only you know.</span><span class="om">Waan dhuunfaa kee dhugaadhaan dhuunfaa godhi; koodii ati qofti beektuun eegama.</span></p>
+<ul class='ck'><li><span class="en">PIN, pattern, password or fingerprint</span><span class="om">PIN, pattern, password ykn quba-maxxansaa</span></li><li><span class="en">Photo of anyone who enters a wrong code 3 times</span><span class="om">Suuraa nama koodii dogoggora yeroo 3 galchuu</span></li><li><span class="en">Decoy Locker with harmless content</span><span class="om">Decoy Locker kan qabiyyee miidhaa hin qabne agarsiisu</span></li><li><span class="en">Private browser and App Locker for other apps</span><span class="om">Browser dhoksaa fi App Locker app biroof</span></li></ul></div>
+<div class="sp-v">🔐<small><span class="en">Stays on your device</span><span class="om">Meeshaa kee irra hafa</span></small></div></div>
+
+<div class="spot rev"><div class="sp-t"><h3><span class="en">Faith, made simple</span><span class="om">Amantaa, salphaatti</span></h3>
+<p><span class="en">Everything for your daily worship rhythm, from the Home screen.</span><span class="om">Hojii ibaadaa guyyaa guyyaa kee hundaaf kan barbaachisu, fuula Home irraa.</span></p>
+<ul class='ck'><li><span class="en">Accurate prayer times and azan alerts</span><span class="om">Yeroo salaataa sirrii fi beeksisa azaan</span></li><li><span class="en">Auto silent mode during prayer</span><span class="om">Yeroo salaataa bilbila ofumaan callisuu</span></li><li><span class="en">Qibla, tasbeeh, Khatm Qur'an, azkar and salawat</span><span class="om">Qibla, tasbeeh, Khatmu Qur’aanaa, azkaara fi salawaata</span></li><li><span class="en">Ethiopian, Gregorian and Hijri calendars together</span><span class="om">Kaalaandarii Itoophiyaa, Gregorian fi Hijri walitti</span></li></ul></div>
+<div class="sp-v">🕌<small><span class="en">Always at hand</span><span class="om">Yeroo hunda harka kee irra</span></small></div></div>
+
+<div class="spot"><div class="sp-t"><h3><span class="en">Learn and grow together</span><span class="om">Wajjin baradhu, wajjin guddadhu</span></h3>
+<p><span class="en">Tools for students and creators, plus a community voice space.</span><span class="om">Meeshaalee barattootaa fi uumtootaaf, akkasumas bakka sagalee hawaasaa.</span></p>
+<ul class='ck'><li><span class="en">Focus timer, GPA calculator and timetable</span><span class="om">Yeroo xiyyeeffannaa, GPA fi sagantaa</span></li><li><span class="en">Word, Sheet, Slide and PDF on your phone</span><span class="om">Word, Sheet, Slide fi PDF bilbila kee irratti</span></li><li><span class="en">Chat Voice rooms to talk, listen and learn</span><span class="om">Kutaalee Chat Voice: haasa’i, dhaggeeffadhu, baradhu</span></li><li><span class="en">Help AI answers app questions step by step</span><span class="om">Help AI gaaffii app tarkaanfiidhaan deebisa</span></li></ul></div>
+<div class="sp-v">🎓<small><span class="en">For students and creators</span><span class="om">Barattootaa fi uumtootaaf</span></small></div></div>
+</section>
+
+<section id="audience"><div class="eyebrow"><span class="en">Who it is for</span><span class="om">Eenyuuf?</span></div><h2><span class="en">Made for everyday life</span><span class="om">Jireenya guyyaa guyyaatiif kan hojjetame</span></h2>
+<p class="lead"><span class="en">Whoever you are, there is something in Nuur Tech for your day.</span><span class="om">Eenyu iyyuu ta’uu kee, Nuur Tech keessa guyyaa keetiif waan jiru ni argatta.</span></p>
+<div class="aud">
+<div class="card"><div class="ic">🎓</div><h3><span class="en">Students</span><span class="om">Barattoota</span></h3><p><span class="en">Focus timer, GPA calculator, timetable, notes and documents in one pocket.</span><span class="om">Yeroo xiyyeeffannaa, GPA, sagantaa, yaadannoo fi dookumantii baqaqa tokkoo keessa.</span></p></div>
+<div class="card"><div class="ic">🕌</div><h3><span class="en">Muslim families</span><span class="om">Maatii Muslimaa</span></h3><p><span class="en">Prayer times, azan, Qibla, tasbeeh and azkar, with calm silent mode.</span><span class="om">Yeroo salaataa, azaan, Qibla, tasbeeh fi azkaara, callisuu ofumaan.</span></p></div>
+<div class="card"><div class="ic">📣</div><h3><span class="en">Creators</span><span class="om">Uumtoota</span></h3><p><span class="en">Captions, bio ideas, post planner and QR tools for your audience.</span><span class="om">Caption, yaada bio, karoora poostii fi QR hordoftootaaf.</span></p></div>
+<div class="card"><div class="ic">💼</div><h3><span class="en">Workers and small businesses</span><span class="om">Hojjetootaa fi daldaltoota xixiqqaa</span></h3><p><span class="en">Track money, plan tasks, edit documents and protect private files.</span><span class="om">Qarshii hordofi, hojii karoorsi, dookumantii gulaali, faayila dhoksaa eegi.</span></p></div>
+</div></section>
+
+<section id="download"><div class="cta"><h2><span class="en">Get Nuur Tech</span><span class="om">Nuur Tech argadhu</span></h2>
+<div class="ver">📱 <span class="en">Current version 1.16.11.4 · Android 7.0+</span><span class="om">Version amma 1.16.11.4 · Android 7.0+</span></div>
+<p><span class="en">The Google Play release is being prepared. Follow our Telegram for the latest version and updates.</span><span class="om">Google Play irratti gadi dhiyaatuuf qophaa’aa jira. Version haaraa fi odeeffannoo Telegram keenya irratti hordofi.</span></p>
+<div class="btns"><a class="btn w" href="https://t.me/Roobeesabaatech" target="_blank" rel="noopener">✈ <span class="en">Join on Telegram</span><span class="om">Telegram irratti makami</span></a><span class="btn dis">▶ <span class="en">Google Play · coming soon</span><span class="om">Google Play · dhiyeenyatti</span></span></div></div></section>
+
+<section id="how"><div class="eyebrow"><span class="en">Get started</span><span class="om">Eegali</span></div><h2><span class="en">Up and running in minutes</span><span class="om">Daqiiqaa muraasaan eegali</span></h2>
+<div class="steps">
+<div class="step"><h3><span class="en">Install</span><span class="om">Install godhi</span></h3><p><span class="en">Get Nuur Tech on your Android phone (Google Play release is coming).</span><span class="om">Nuur Tech bilbila Android kee irratti argadhu (Google Play dhiyeenyatti).</span></p></div>
+<div class="step"><h3><span class="en">Choose your language</span><span class="om">Afaan kee filadhu</span></h3><p><span class="en">Pick Afaan Oromoo or English. Permissions are asked only when you use a feature.</span><span class="om">Afaan Oromoo ykn English filadhu. Hayyamni yeroo feature fayyadamtu qofa gaafatama.</span></p></div>
+<div class="step"><h3><span class="en">Use and grow</span><span class="om">Fayyadami, guddadhu</span></h3><p><span class="en">Open any tool from Home. Ask Help AI anytime if you get stuck.</span><span class="om">Meeshaa kamiyyuu Home irraa bani. Yoo rakkatte yeroo kamiyyuu Help AI gaafadhu.</span></p></div>
+</div></section>
+
+<section id="vision"><div class="eyebrow"><span class="en">Vision</span><span class="om">Mul’ata</span></div>
+<h2><span class="en">Technology in our own language, for the whole world</span><span class="om">Teeknooloojii afaan keenyaan, addunyaa hundaaf</span></h2>
+<p class="lead"><span class="en">Nuur Tech began as one developer's idea and grows with every update. Our goal is to keep building it into a world-class technology product that people everywhere can trust and admire, while staying private, useful and kind to everyday users.</span><span class="om">Nuur Tech yaada dargaggeessa tokkoo irraa jalqabee haaromsa hundaan guddata. Kaayyoon keenya oomisha teeknooloojii sadarkaa addunyaa taasisuu, namoonni bakka hundaa itti amanan fi itti dinqisiifatan; dhoksaa, bu’aa qabeessa fi fayyadamaa guyyaa guyyaaf kan toltuu ta’ee.</span></p>
+<div class="pgrid">
+<div class="card"><div class="ic">🌍</div><h3><span class="en">Global ambition</span><span class="om">Kaayyoo addunyaa</span></h3><p><span class="en">Started in Ethiopia, built to serve people everywhere.</span><span class="om">Itoophiyaa keessaa jalqabe, namoota bakka hundaa tajaajiluuf kan ijaarame.</span></p></div>
+<div class="card"><div class="ic">🗣️</div><h3><span class="en">Language first</span><span class="om">Afaan duraa</span></h3><p><span class="en">Afaan Oromoo is a first-class language, not an afterthought.</span><span class="om">Afaan Oromoo afaan duraati, dabalataa miti.</span></p></div>
+<div class="card"><div class="ic">🛡️</div><h3><span class="en">Privacy by design</span><span class="om">Dhoksaa jalqabumaa</span></h3><p><span class="en">We design features so your data stays yours.</span><span class="om">Feature hundi daataan kee kee akka ta’ee hafuuf kan qophaa’e.</span></p></div>
+<div class="card"><div class="ic">🚀</div><h3><span class="en">Always improving</span><span class="om">Yeroo hunda fooyya’aa</span></h3><p><span class="en">New tools and polish arrive with every release.</span><span class="om">Meeshaaleen haaraa fi fooyya’iinsi haaromsa hundaan dhufa.</span></p></div>
+</div></section>
+
+<section id="roadmap"><div class="eyebrow"><span class="en">Roadmap</span><span class="om">Karoora</span></div><h2><span class="en">Where Nuur Tech is going</span><span class="om">Nuur Tech gara eessa deema</span></h2>
+<p class="lead"><span class="en">A living plan. Items may change as we learn from users. No dates are promised.</span><span class="om">Karoora jiraataa. Barumsa fayyadamtootaa irraa jijjiiramuu danda’a. Guyyaan hin kennamne.</span></p>
+<div class="road">
+<div class="rc"><h3><span class="dot"></span><span class="en">Now</span><span class="om">Amma</span></h3><ul><li><span class="en">20+ tools in one app</span><span class="om">Meeshaalee 20+ app tokko keessa</span></li><li><span class="en">Google sign-in and private Drive backup</span><span class="om">Google sign-in fi backup Drive dhoksaa</span></li><li><span class="en">Locker, App Locker and intruder photo</span><span class="om">Locker, App Locker fi suuraa nama seenuu yaale</span></li><li><span class="en">Chat Voice rooms</span><span class="om">Kutaalee Chat Voice</span></li></ul></div>
+<div class="rc"><h3><span class="dot n"></span><span class="en">Next</span><span class="om">Itti aanu</span></h3><ul><li><span class="en">Google Play release</span><span class="om">Gadi dhiyeessuu Google Play</span></li><li><span class="en">Smaller app size</span><span class="om">App xiqqeessuu</span></li><li><span class="en">More Chat Voice features</span><span class="om">Feature Chat Voice dabalataa</span></li><li><span class="en">More polish across all tools</span><span class="om">Meeshaalee hunda fooyyessuu</span></li></ul></div>
+<div class="rc"><h3><span class="dot f"></span><span class="en">Future</span><span class="om">Fuulduratti</span></h3><ul><li><span class="en">AI Tech & Code Lab</span><span class="om">AI Tech & Code Lab</span></li><li><span class="en">More languages and tools</span><span class="om">Afaanonni fi meeshaaleen dabalataa</span></li><li><span class="en">New ideas from our community</span><span class="om">Yaada haaraa hawaasa keenyaa irraa</span></li><li><span class="en">Growing into a world-class product</span><span class="om">Oomisha sadarkaa addunyaa ta’uuf guddachuu</span></li></ul></div>
+</div></section>
+
+<section id="whatsnew"><div class="eyebrow"><span class="en">What is new</span><span class="om">Waan haaraa</span></div><h2><span class="en">Recently added</span><span class="om">Dhiyeenyatti kan dabalame</span></h2>
+<div class="timeline">
+<div class="tl"><small><span class="en">NEW</span><span class="om">HAARAA</span></small><b><span class="en">Developer Gallery</span><span class="om">Gaalarii Developer</span></b><p><span class="en">Download developer photos once and view them offline.</span><span class="om">Suuraalee developer yeroo tokko buufadhu, internet malee ilaali.</span></p></div>
+<div class="tl"><small><span class="en">IMPROVED</span><span class="om">FOOYYA’E</span></small><b><span class="en">Built-in QR camera scanner</span><span class="om">Scanner QR kaameraa app keessaa</span></b><p><span class="en">Scan QR codes directly in the app with clearer messages.</span><span class="om">QR app keessatti kallattiin scan godhi, ergaan ifa ta’e.</span></p></div>
+<div class="tl"><small><span class="en">NEW</span><span class="om">HAARAA</span></small><b><span class="en">Google sign-in and private Drive backup</span><span class="om">Google sign-in fi backup Drive dhoksaa</span></b><p><span class="en">Sign in and back up to a private folder only Nuur Tech can see.</span><span class="om">Seenii kuusaa dhoksaa Nuur Tech qofti ilaaluu danda’u keessatti backup godhi.</span></p></div>
+<div class="tl"><small><span class="en">IMPROVED</span><span class="om">FOOYYA’E</span></small><b><span class="en">Help AI and Afaan Oromoo texts</span><span class="om">Help AI fi barreeffama Afaan Oromoo</span></b><p><span class="en">More answers, and Oromo texts kept exactly as written.</span><span class="om">Deebii dabalataa, barreeffamni Oromoo akkuma barreeffametti eegame.</span></p></div>
+</div></section>
+
+<section id="privacy-first"><div class="eyebrow"><span class="en">Trust</span><span class="om">Amanamummaa</span></div><h2><span class="en">Privacy and safety first</span><span class="om">Dhoksaa fi nageenya duraan</span></h2>
+<div class="pgrid">
+<div class="card"><div class="ic">📱</div><h3><span class="en">On your device</span><span class="om">Meeshaa kee irra</span></h3><p><span class="en">Notes, tasks, money, habits, documents and Locker stay on your phone.</span><span class="om">Yaadannoo, hojii, qarshii, gochaa, dookumantii fi Locker bilbila kee irra jiru.</span></p></div>
+<div class="card"><div class="ic">🚫</div><h3><span class="en">No ads, no selling</span><span class="om">Ads hin jiru, hin gurgurru</span></h3><p><span class="en">We never sell your data and show no third-party ads.</span><span class="om">Daataa kee gonkumaa hin gurgurru; ads nama biraa hin agarsiifnu.</span></p></div>
+<div class="card"><div class="ic">✅</div><h3><span class="en">Optional permissions</span><span class="om">Hayyama filannoo</span></h3><p><span class="en">Each permission is requested only for its feature and can be revoked.</span><span class="om">Hayyamni hundi feature isaatiif qofa gaafatama; deebisuu dandeessa.</span></p></div>
+<div class="card"><div class="ic">☁️</div><h3><span class="en">Your own Drive folder</span><span class="om">Kuusaa Drive kee</span></h3><p><span class="en">Backups go to a private app folder only Nuur Tech can see.</span><span class="om">Backup kuusaa dhoksaa Nuur Tech qofti ilaaluu danda’utti deema.</span></p></div>
+</div>
+<p style="margin-top:16px"><span class="en">Read the full <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</span><span class="om"><a href="privacy.html">Seera Dhoksaa</a> fi <a href="terms.html">Haala Fayyadamaa</a> guutuu dubbisi.</span></p></section>
+
+<section id="faq" class="faq"><div class="eyebrow">FAQ</div><h2><span class="en">Frequently asked questions</span><span class="om">Gaaffilee yeroo baay’ee gaafataman</span></h2><details><summary><span><span class="en">Is Nuur Tech free?</span><span class="om">Nuur Tech bilisaa dhaa?</span></span></summary><p><span class="en">Yes. Nuur Tech is free to use and shows no third-party ads.</span><span class="om">Eeyyee. Nuur Tech bilisaan fayyadamama, beeksisni (ads) hin jiru.</span></p></details><details><summary><span><span class="en">Which phones does it work on?</span><span class="om">Bilbila kamirratti hojjeta?</span></span></summary><p><span class="en">Android 7.0 and higher, including low-memory Android Go phones.</span><span class="om">Android 7.0 fi isa ol, bilbila Android Go xiqqaa dabalatee.</span></p></details><details><summary><span><span class="en">Does it need internet?</span><span class="om">Interneetii barbaada?</span></span></summary><p><span class="en">Most tools (calendar, tasbeeh, notes, tasks, Locker, documents, Help AI) work offline. Weather, news, exchange rates, Chat Voice, Google sign-in and backup need internet.</span><span class="om">Meeshaaleen baay’een (kaalaandarii, tasbeeh, yaadannoo, hojii, Locker, dookumantii, Help AI) internet malee hojjetu. Haala qilleensaa, oduu, sharafa, Chat Voice, Google sign-in fi backup interneetii barbaadu.</span></p></details><details><summary><span><span class="en">Is my data safe?</span><span class="om">Daataan koo amansiisaadhaa?</span></span></summary><p><span class="en">Your notes, tasks, money, habits, documents and Locker stay on your device. We do not sell data. See the Privacy Policy for details.</span><span class="om">Yaadannoon, hojiin, qarshiin, gochaan, dookumantiin fi Locker kee meeshaa kee irra jira. Daataa hin gurgurru. Bal’ina Seera Dhoksaa keessatti ilaali.</span></p></details><details><summary><span><span class="en">I forgot my Locker code. Can you recover it?</span><span class="om">Koodii Locker irraanfadheera. Deebisuu dandeessuu?</span></span></summary><p><span class="en">No. For your privacy we cannot recover codes or files, so keep a safe reminder of your code and back up what matters.</span><span class="om">Lakki. Dhoksaa keetiif koodii ykn faayila deebisuu hin dandeenyu; kanaaf koodii kee bakka nageenya qabuutti yaadadhu, kan barbaachisu backup godhi.</span></p></details><details><summary><span><span class="en">How do I back up my data?</span><span class="om">Daataa koo akkamitti backup godha?</span></span></summary><p><span class="en">Open Backup & Restore, sign in with Google, and back up to your private Drive app folder, or save a backup file. Only Nuur Tech can see that folder.</span><span class="om">Backup & Restore bani, Google'n seeni, Drive kee keessatti kuusaa dhoksaa app keessatti backup godhi, ykn faayila olkaa’i. Nuur Tech qofa kuusaa sana ilaala.</span></p></details><details><summary><span><span class="en">How do I delete my data?</span><span class="om">Daataa koo akkamitti haqa?</span></span></summary><p><span class="en">Uninstall the app to remove local data, and delete any Drive backup from Google Drive → Manage apps → Nuur Tech. See the Privacy Policy for all steps.</span><span class="om">Daataa meeshaa irraa haquuf app balleessi; backup Drive irra jiru Google Drive → Manage apps → Nuur Tech irraa haqi. Tarkaanfiin guutuun Seera Dhoksaa keessa jira.</span></p></details><details><summary><span><span class="en">Which languages are supported?</span><span class="om">Afaan kam?</span></span></summary><p><span class="en">Afaan Oromoo and English, and you can switch any time in the app.</span><span class="om">Afaan Oromoo fi English; yeroo kamiyyuu app keessatti jijjiiruu dandeessa.</span></p></details><details><summary><span><span class="en">Where is the Play Store link?</span><span class="om">Linkiin Play Store eessa?</span></span></summary><p><span class="en">Nuur Tech is preparing for Google Play. This page will show the link as soon as it is live.</span><span class="om">Nuur Tech Google Play irratti gadi dhiyaachuuf qophaa’aa jira. Yeroo banamu fuula kana irratti link ni mul’ata.</span></p></details></section>
+
+<section id="about"><div class="eyebrow"><span class="en">The developer</span><span class="om">Developer</span></div><h2><span class="en">Meet the maker</span><span class="om">Isa kan Nuur Tech hojjete</span></h2>
+<div class="dev"><img src="dev.jpg" alt="Robsen Mohammed Ahmed" width="200" height="200"><div>
+<h3>Robsen Mohammed Ahmed</h3><div class="role">Roobee Sabaa · Roobee Sabaa Tech</div>
+<p><span class="en">Computer Science student at Gelemso Polytechnic College, building web and mobile apps to serve our community, in our own language. Nuur Tech grows with the support of family, friends and everyone who uses it.</span><span class="om">Barataa Computer Science Gelemso Polytechnic College, app web fi mobile hawaasa keenyaaf afaan keenyaan ijaaru. Nuur Tech deeggarsa maatii, hiriyyoota fi fayyadamtoota hundaan guddata.</span></p>
+<div class="sbs"><a class="sb" style="--c:#229ED9" href="https://t.me/Roobeesabaatech" target="_blank" rel="noopener" aria-label="Telegram"><i>✈</i><span>Telegram</span></a><a class="sb" style="--c:#1877F2" href="https://facebook.com/Roobeesabaatech" target="_blank" rel="noopener" aria-label="Facebook"><i>f</i><span>Facebook</span></a><a class="sb" style="--c:#E1306C" href="https://instagram.com/Roobeesabaatech" target="_blank" rel="noopener" aria-label="Instagram"><i>◎</i><span>Instagram</span></a><a class="sb" style="--c:#111111" href="https://www.tiktok.com/@Roobeesabaatech" target="_blank" rel="noopener" aria-label="TikTok"><i>♪</i><span>TikTok</span></a><a class="sb" style="--c:#24292f" href="https://github.com/Roobeesabaatech" target="_blank" rel="noopener" aria-label="GitHub"><i>&lt;/&gt;</i><span>GitHub</span></a></div></div></div></section>
+
+<section id="brand"><div class="eyebrow"><span class="en">Brand kit</span><span class="om">Meeshaalee Brand</span></div><h2><span class="en">Logo and banner</span><span class="om">Logo fi banner</span></h2>
+<p class="lead"><span class="en">Writing about Nuur Tech? Use these official assets.</span><span class="om">Waa’ee Nuur Tech barreessuu barbaaddaa? Meeshaalee idilee kana fayyadami.</span></p>
+<div class="kit">
+<div class="card"><img class="logoimg" src="logo.png" alt="Nuur Tech logo" width="96" height="96"><h3><span class="en">Logo</span><span class="om">Logo</span></h3><p><a href="logo.png" download><span class="en">Download PNG</span><span class="om">PNG buusi</span></a></p></div>
+<div class="card"><img src="banner-800.jpg" alt="Nuur Tech banner" width="800" height="364"><h3><span class="en">Banner</span><span class="om">Banner</span></h3><p><a href="banner.jpg" download><span class="en">Download JPG</span><span class="om">JPG buusi</span></a></p></div>
+<div class="card"><h3><span class="en">Colors</span><span class="om">Halluuwwan</span></h3><p><span class="en">Royal blue, gold and teal.</span><span class="om">Cuuphaa buluu, warqee fi magariisa-bulaa.</span></p><div class="sw"><i style="background:#0a2a8f"></i><i style="background:#fbbf24"></i><i style="background:#0f766e"></i><i style="background:#0369a1"></i></div></div>
+</div></section>
+
+<section id="support"><div class="eyebrow"><span class="en">Support</span><span class="om">Deeggarsa</span></div><h2><span class="en">Help Nuur Tech keep growing</span><span class="om">Nuur Tech akka guddatu gargaari</span></h2>
+<p class="lead"><span class="en">Nuur Tech is built by one developer. A laptop, a modern phone or any small help lets us build and publish faster. Even a small help means a lot.</span><span class="om">Nuur Tech developer tokkoon ijaarama. Kompiitara, bilbila ammayyaa ykn gargaarsa xiqqaan nu saffisiisa. Gargaarsi xiqqaanis gatii guddaa qaba.</span></p>
+<div class="needs"><div class="need"><div class="big">💻</div><h3>Laptop</h3><p><span class="en">To build, test and publish new apps faster.</span><span class="om">App haaraa ijaaruu, qorachuu fi baasuuf saffisaan.</span></p></div>
+<div class="need"><div class="big">📱</div><h3><span class="en">Modern smartphone</span><span class="om">Bilbila ammayyaa</span></h3><p><span class="en">To test apps and improve the work.</span><span class="om">App qorachuu fi hojii fooyyessuuf.</span></p></div>
+<div class="need"><div class="big">💰</div><h3><span class="en">Financial support</span><span class="om">Deeggarsa maallaqaa</span></h3><p><span class="en">Play Store developer account (about $25), internet data and daily needs.</span><span class="om">Account developer Play Store (gara $25), data interneetii fi fedhii guyyaa.</span></p></div></div>
+<p><a class="btn b" href="support.html">❤ <span class="en">How to support</span><span class="om">Akkamitti deeggaruu</span></a></p></section>
+
+<section id="community"><div class="eyebrow"><span class="en">Community</span><span class="om">Hawaasa</span></div><h2><span class="en">Follow Nuur Tech</span><span class="om">Nuur Tech hordofi</span></h2>
+<p class="lead"><span class="en">Get updates, tips and new features on our channels.</span><span class="om">Odeeffannoo haaraa, gorsa fi feature haaraa channel keenya irratti argadhu.</span></p>
+<div class="sbs" style="margin-bottom:22px"><a class="sb" style="--c:#229ED9" href="https://t.me/Roobeesabaatech" target="_blank" rel="noopener" aria-label="Telegram"><i>✈</i><span>Telegram</span></a><a class="sb" style="--c:#1877F2" href="https://facebook.com/Roobeesabaatech" target="_blank" rel="noopener" aria-label="Facebook"><i>f</i><span>Facebook</span></a><a class="sb" style="--c:#E1306C" href="https://instagram.com/Roobeesabaatech" target="_blank" rel="noopener" aria-label="Instagram"><i>◎</i><span>Instagram</span></a><a class="sb" style="--c:#111111" href="https://www.tiktok.com/@Roobeesabaatech" target="_blank" rel="noopener" aria-label="TikTok"><i>♪</i><span>TikTok</span></a><a class="sb" style="--c:#24292f" href="https://github.com/Roobeesabaatech" target="_blank" rel="noopener" aria-label="GitHub"><i>&lt;/&gt;</i><span>GitHub</span></a></div>
+<div class="share"><h3 style="margin:0 0 4px"><span class="en">Share Nuur Tech</span><span class="om">Nuur Tech qoodi</span></h3><p style="margin:0;color:var(--mut)"><span class="en">Know someone who would love it? Send them the link.</span><span class="om">Nama jaalatu beektaa? Link isaaf ergi.</span></p>
+<div class="btns"><button class="btn b" onclick="ntShare()">↗ <span class="en">Share</span><span class="om">Qoodi</span></button><button class="btn o" id="copybtn" onclick="ntCopy()">🔗 <span class="en">Copy link</span><span class="om">Link koppii godhi</span></button><a class="btn o" href="https://t.me/share/url?url=https%3A%2F%2Froobeesabaatech.github.io%2Fnuurtech%2F&text=Nuur%20Tech" target="_blank" rel="noopener">✈ Telegram</a></div></div></section>
+
+<section id="contact"><div class="cta"><h2><span class="en">Questions, ideas or feedback?</span><span class="om">Gaaffii, yaada ykn ergaa qabdaa?</span></h2>
+<p><span class="en">We read every message. Tell us what you would like to see in Nuur Tech.</span><span class="om">Ergaa hunda dubbisna. Nuur Tech keessatti maal ilaaluu barbaaddu nutti himi.</span></p>
+<div class="btns"><a class="btn w" href="mailto:Robsenmahammed@gmail.com">✉ Robsenmahammed@gmail.com</a></div>
+<p style="margin-top:14px;font-size:13.5px;opacity:.9">Package: <code style="background:rgba(255,255,255,.18);color:#fff">com.roobeesabaa.nuurtech</code></p></div><p style="text-align:center;margin:26px 0 10px;color:var(--mut)"><span class="en">Or send us a message here:</span><span class="om">Ykn asirraa ergaa nuuf ergi:</span></p>
+<form class="form" onsubmit="return ntSend(event)"><input name="n" required placeholder="Name / Maqaa"><textarea name="m" required placeholder="Message / Ergaa"></textarea><button class="btn b" type="submit" style="justify-content:center">✉ <span class="en">Send message</span><span class="om">Ergaa ergi</span></button></form>
+</section>
+</div>
+
+<footer class="nf"><div class="wrap">
+<a class="fb" href="index.html"><img src="logo.png" alt="">Nuur Tech</a>
+<div class="tag"><span class="en">Learn • Organize • Grow, technology for a better life</span><span class="om">Baradhu • Qindeessi • Guddadhu, teeknooloojii jireenya gaarii tiif</span></div>
+<div class="fl"><a href="index.html"><span class="en">Home</span><span class="om">Mana</span></a> <span class="s">|</span> <a href="index.html#features"><span class="en">Features</span><span class="om">Meeshaalee</span></a> <span class="s">|</span> <a href="privacy.html"><span class="en">Privacy</span><span class="om">Dhoksaa</span></a> <span class="s">|</span> <a href="terms.html"><span class="en">Terms</span><span class="om">Haala</span></a> <span class="s">|</span> <a href="support.html"><span class="en">Support</span><span class="om">Deeggarsa</span></a> <span class="s">|</span> <a href="mailto:Robsenmahammed@gmail.com">Email</a></div>
+<div class="fs"><a  style="--c:#229ED9" href="https://t.me/Roobeesabaatech" target="_blank" rel="noopener" aria-label="Telegram"><i>✈</i><span>Telegram</span></a><a  style="--c:#1877F2" href="https://facebook.com/Roobeesabaatech" target="_blank" rel="noopener" aria-label="Facebook"><i>f</i><span>Facebook</span></a><a  style="--c:#E1306C" href="https://instagram.com/Roobeesabaatech" target="_blank" rel="noopener" aria-label="Instagram"><i>◎</i><span>Instagram</span></a><a  style="--c:#111111" href="https://www.tiktok.com/@Roobeesabaatech" target="_blank" rel="noopener" aria-label="TikTok"><i>♪</i><span>TikTok</span></a><a  style="--c:#24292f" href="https://github.com/Roobeesabaatech" target="_blank" rel="noopener" aria-label="GitHub"><i>&lt;/&gt;</i><span>GitHub</span></a></div>
+<hr><div class="cp">&copy; 2026 <b>Roobee Sabaa Tech</b>. <span class="en">All rights reserved.</span><span class="om">Mirgi hundi eegameera.</span><br><span class="en">Built with</span><span class="om">Kan hojjetame</span> ❤️ <span class="en">by</span><span class="om">kan</span> <b>Robsen Mohammed Ahmed</b></div>
+</div></footer><div class="tback" id="tback" onclick="if(event.target===this)ntThemeClose()"><div class="tdlg" role="dialog" aria-label="Theme"><h3><span class="en">Choose theme</span><span class="om">Bifa filadhu</span></h3><button class="topt" data-t="dark" onclick="ntSetTheme('dark')">Dark<i></i></button><button class="topt" data-t="light" onclick="ntSetTheme('light')">Light<i></i></button><button class="topt" data-t="islamic" onclick="ntSetTheme('islamic')">Islamic<i></i></button><button class="topt" data-t="student" onclick="ntSetTheme('student')">Student<i></i></button></div></div>
+<script>
+(function(){var c=document.querySelectorAll('.chip'),k=document.querySelectorAll('#grid .card');
+c.forEach(function(b){b.addEventListener('click',function(){c.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var f=b.getAttribute('data-f');k.forEach(function(d){d.classList.toggle('hide',!(f==='all'||d.getAttribute('data-cat')===f))})})});
+document.querySelectorAll('#nav a.l').forEach(function(a){a.addEventListener('click',function(){document.getElementById('nav').classList.remove('open')})});})();
+</script><script>
+(function(){var pb=document.createElement('div');pb.id='pbar';document.body.appendChild(pb);
+var tt=document.createElement('button');tt.id='totop';tt.setAttribute('aria-label','Top');tt.innerHTML='↑';tt.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};document.body.appendChild(tt);
+function sc(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;pb.style.width=(m>0?(h.scrollTop/m*100):0)+'%';tt.classList.toggle('show',h.scrollTop>500)}
+window.addEventListener('scroll',sc,{passive:true});sc();
+document.querySelectorAll('.card,.step,.rc,.tl,.dev,.share').forEach(function(e){e.classList.add('rv')});var els=document.querySelectorAll('.rv');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}else{els.forEach(function(e){e.classList.add('in')})}
+document.querySelectorAll('[data-count]').forEach(function(n){var t=parseInt(n.getAttribute('data-count'),10),s=n.getAttribute('data-suf')||'',o=new IntersectionObserver(function(es){if(es[0].isIntersecting){o.disconnect();var i=0,st=Math.max(1,Math.round(t/30)),iv=setInterval(function(){i+=st;if(i>=t){i=t;clearInterval(iv)}n.textContent=i+s},30)}});o.observe(n)});
+window.ntShare=function(){var u='https://roobeesabaatech.github.io/nuurtech/',t='Nuur Tech';if(navigator.share){navigator.share({title:t,text:t+': Learn • Organize • Grow',url:u}).catch(function(){})}else{ntCopy()}};
+window.ntCopy=function(){var u='https://roobeesabaatech.github.io/nuurtech/',b=document.getElementById('copybtn');function ok(){if(b){var o=b.innerHTML;b.innerHTML='✓';setTimeout(function(){b.innerHTML=o},1500)}}
+if(navigator.clipboard){navigator.clipboard.writeText(u).then(ok,ok)}else{ok()}};
+})();
+</script><script>
+(function(){
+var g=document.getElementById('gal');
+window.ntGal=function(d){if(g)g.scrollBy({left:d*236,behavior:'smooth'})};
+var lb=document.createElement('div');lb.className='lb';lb.innerHTML='<img alt="">';lb.onclick=function(){lb.classList.remove('open')};document.body.appendChild(lb);
+window.ntZoom=function(f){var i=f.querySelector('img');lb.querySelector('img').src=i.src;lb.classList.add('open')};
+document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')});
+window.ntSend=function(ev){ev.preventDefault();var f=ev.target,n=f.elements['n'].value,m=f.elements['m'].value;
+location.href='mailto:Robsenmahammed@gmail.com?subject='+encodeURIComponent('Nuur Tech: message from '+n)+'&body='+encodeURIComponent(m+'\n\n- '+n);return false};
+})();
+</script></body></html>
