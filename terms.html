@@ -28,7 +28,7 @@ html[data-lang="om"] .en{display:none!important}html[data-lang="en"] .om{display
 /* header */
 header.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
 header.top .wrap{display:flex;align-items:center;gap:10px;height:62px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.logo{flex:none;display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
 .logo svg{width:34px;height:34px;flex:none}
 nav.links{margin-left:auto;display:flex;align-items:center;gap:4px}
 nav.links a.l{color:var(--mut);text-decoration:none;font-size:14.5px;font-weight:600;padding:8px 11px;border-radius:10px}
@@ -36,8 +36,8 @@ nav.links a.l:hover{background:var(--bg2);color:var(--ink)}
 .ib{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;height:38px;min-width:38px;padding:0 11px;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px}
 .ib:hover{border-color:var(--brand)}
 .burger{display:none}
-@media(max-width:860px){.burger{display:inline-flex;margin-left:auto}nav.links{position:absolute;left:0;right:0;top:62px;flex-direction:column;align-items:stretch;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px 16px;display:none;margin:0}nav.links.open{display:flex}nav.links a.l{padding:12px}.tools{display:flex;gap:8px;margin-top:6px}}
-@media(min-width:861px){.tools{display:flex;gap:8px;margin-left:8px}}
+@media(max-width:1100px){.burger{display:inline-flex;margin-left:auto}nav.links{position:absolute;left:0;right:0;top:62px;flex-direction:column;align-items:stretch;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px 16px;display:none;margin:0}nav.links.open{display:flex}nav.links a.l{padding:12px}.tools{display:flex;gap:8px;margin-top:6px}}
+@media(min-width:1101px){.tools{display:flex;gap:8px;margin-left:8px}}
 /* hero */
 .hero{position:relative;overflow:hidden;background:var(--grad);color:#fff;padding:64px 0 78px}
 .hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(60px);opacity:.35;pointer-events:none}
