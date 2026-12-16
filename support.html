@@ -237,6 +237,18 @@ nav.links .tools{display:none!important}
 .mtools .ib{padding:0;width:38px}
 }
 @media(max-width:360px){.logo{font-size:16px}.logo img{width:30px;height:30px}.mtools .langsel{padding:0 24px 0 9px}}
+
+.gd{display:grid;grid-template-columns:230px 1fr;gap:30px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:26px;margin:0 0 20px;box-shadow:var(--shadow)}
+.gd.rev{grid-template-columns:1fr 230px}.gd.rev .pf{order:2}
+.gd .pf{width:230px}
+.gd h3{margin:0 0 4px;font-size:23px;display:flex;align-items:center;gap:10px}
+.gd h3 .gi2{width:42px;height:42px;border-radius:13px;background:var(--grad);display:grid;place-items:center;font-size:22px;flex:none}
+.gd .tg{color:var(--brand);font-weight:800;font-size:14px;margin:0 0 10px}
+.gd p{margin:0 0 12px;color:var(--mut)}
+.gd .hw{font-weight:800;margin:12px 0 6px}
+.gd ol{margin:0 0 12px;padding-left:22px}.gd ol li{margin:0 0 6px}
+.gd .tip{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:14.5px}
+@media(max-width:760px){.gd,.gd.rev{grid-template-columns:1fr;padding:20px;gap:18px}.gd .pf,.gd.rev .pf{order:0;width:210px;margin:0 auto}.gd h3{font-size:21px}}
 </style></head><body>
 <header class="top"><div class="wrap">
 <a class="logo" href="index.html"><img src="logo.png" alt="Nuur Tech logo">Nuur Tech</a>
